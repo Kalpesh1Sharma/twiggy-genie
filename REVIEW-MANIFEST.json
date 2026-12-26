@@ -5,7 +5,7 @@
     ".env.example": "f0271bce4e4f841f4b1ae5c3138993ad38b7abbf34901262018e2a6fe9a2dbd5",
     ".env.railway.example": "ce111dccedaf793506f8f6d6d549c68c6195f117b1cbc3586b70c6b1f8dcd3e6",
     ".gitattributes": "045e0a5ec348aa4df68544eb6c77b04f39e9ff1babea2602ae45802501f52680",
-    ".github/workflows/test.yml": "e03c4b393bcf4c462ca1cc94d8d552251e27b1076f3d7514b4791c6e7987ba33",
+    ".github/workflows/test.yml": "96c4ff6ef454ebefe54569acc3137fc354f42d7a3346a3a29be9866215e9c266",
     ".gitignore": "1e92362e69dd98edeb3724d33cea970ea18c522415e4016fcbe9f97a010e4b89",
     "ARCHITECTURE.md": "7ead848a8c32b9f3cbc26086210d3e6d58140c30d9093ead247a632fb7914360",
     "DEPLOYMENT.md": "e3760414cd6752ce473f6e8d87222c0284d6fb2d9e14742f268bc9615b233085",

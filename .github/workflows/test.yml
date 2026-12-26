@@ -42,7 +42,7 @@ jobs:
           python run_challenge.py mcp --output ci-reports/mcp.json
           python run_challenge.py dialogue --output ci-reports/dialogue.json
           python test_provider_matrix.py ci-reports/matrix.json
-          curl -fsS --max-time 30 --retry 2 https://railway.com/railway.schema.json -o ci-reports/schema.json
+          curl -fsSL --proto '=https' --proto-redir '=https' --max-redirs 4 --max-time 30 --retry 2 https://railway.com/railway.schema.json -o ci-reports/schema.json
           python ci_checks.py ci-reports ci-reports/schema.json
       - name: Docker production image and disposable persistent state
         env:
