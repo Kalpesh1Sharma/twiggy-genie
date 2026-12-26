@@ -1,0 +1,73 @@
+{
+  "docker_build": "unverified",
+  "workers": 1,
+  "static_files": 74,
+  "health": true,
+  "graceful_restart": true,
+  "sqlite_persistence": true,
+  "authenticated_sse": true,
+  "browser_checkout": true,
+  "sdk_trace": [
+    {
+      "tool": "search_restaurants",
+      "error": false
+    },
+    {
+      "tool": "add_to_cart",
+      "error": false,
+      "items": [
+        [
+          "D0001",
+          1
+        ]
+      ],
+      "total": 343,
+      "revision": 1
+    },
+    {
+      "tool": "view_cart",
+      "error": false,
+      "items": [
+        [
+          "D0001",
+          1
+        ]
+      ],
+      "total": 343,
+      "revision": 1
+    },
+    {
+      "tool": "preview_order",
+      "error": false,
+      "items": [
+        [
+          "D0001",
+          1
+        ]
+      ],
+      "total": 343,
+      "revision": 1
+    },
+    {
+      "simulated_user_turn": "Yes",
+      "amount": 343,
+      "stage": 1
+    },
+    {
+      "tool": "place_order",
+      "error": false
+    },
+    {
+      "tool": "view_cart",
+      "error": false,
+      "items": [],
+      "total": 0,
+      "revision": 2
+    },
+    {
+      "tool": "track_order",
+      "error": false,
+      "status": "PLACED"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+name: Integration
+on: [push, pull_request]
+permissions:
+  contents: read
+concurrency:
+  group: test-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      GENIE_PROVIDER: deterministic
+      DB: ":memory:"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          python -m pip install -r requirements.lock -r requirements-browser.txt ruff==0.17.8
+          python -m pip check
+          ruff check --isolated --select E7,E9,F .
+          python -m playwright install --with-deps chromium
+      - name: Verify the six original organizer inputs
+        env:
+          TWIGGY_DATASET_URL: ${{ vars.TWIGGY_DATASET_URL }}
+        run: |
+          if [ ! -f data/dishes.json ]; then python setup_catalogue.py --official-download; fi
+          python setup_catalogue.py --check
+      - run: python -m unittest -q
+      - run: python release.py && python preflight.py Twiggy-Phase5C-Release.zip
+      - name: Deterministic acceptance
+        run: |
+          mkdir ci-reports
+          for suite in sample adversarial phase2; do
+            python evaluate.py --provider deterministic --suite "$suite" --fixed-hour 12 --output "ci-reports/$suite.json"
+          done
+          python run_challenge.py mcp --output ci-reports/mcp.json
+          python run_challenge.py dialogue --output ci-reports/dialogue.json
+          python test_provider_matrix.py ci-reports/matrix.json
+          curl -fsS --max-time 30 --retry 2 https://railway.com/railway.schema.json -o ci-reports/schema.json
+          python ci_checks.py ci-reports ci-reports/schema.json
+      - name: Docker production image and disposable persistent state
+        env:
+          TWIGGY_DATASET_URL: ${{ vars.TWIGGY_DATASET_URL }}
+        run: python docker_check.py --public-release Twiggy-Phase5C-Release.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deterministic-summary
+          path: ci-reports/aggregate.json
+          if-no-files-found: error
+          retention-days: 7

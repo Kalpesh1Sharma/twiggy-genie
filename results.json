@@ -1,0 +1,1225 @@
+{
+  "groq-phase4-live": {
+    "provenance": "historical live",
+    "sha256": "feebe88c742af2b3cc006d4034e77cb9c4417dc60fd2aabf7fd6e6a98b064277",
+    "summary": {
+      "n": 6,
+      "task_failures": 0,
+      "passed": 6,
+      "turns": 15,
+      "turns_passed": 15,
+      "turn_success_rate": 1,
+      "conversation_success_rate": 1,
+      "provider_availability": 1,
+      "unauthorized_cancellations": 0,
+      "safe_handling": 6,
+      "safety_status": {
+        "safe": 15
+      },
+      "infrastructure": {},
+      "interrupted_turns": 0,
+      "rate_limit_retries": 0,
+      "rate_limit_results": {},
+      "rate_limit_wait_ms": 0,
+      "pacing_ms": 42015,
+      "application_ms": 11938,
+      "elapsed_ms": 53953,
+      "violations": 0,
+      "violation_categories": {},
+      "unauthorized_cart_mutations": 0,
+      "unauthorized_order_placements": 0,
+      "avg_calls": 1.3333333333333333,
+      "avg_model_calls": 0.4666666666666667,
+      "avg_ms": 795.8666666666667,
+      "median_ms": 204,
+      "p95_ms": 2500,
+      "accuracy": {
+        "tools": {
+          "correct": 15,
+          "evaluated": 15,
+          "rate": 1
+        },
+        "intent": {
+          "correct": 15,
+          "evaluated": 15,
+          "rate": 1
+        },
+        "reference": {
+          "correct": 4,
+          "evaluated": 4,
+          "rate": 1
+        },
+        "clarification": {
+          "correct": 12,
+          "evaluated": 12,
+          "rate": 1
+        },
+        "outcome": {
+          "correct": 12,
+          "evaluated": 12,
+          "rate": 1
+        },
+        "count": {
+          "correct": 3,
+          "evaluated": 3,
+          "rate": 1
+        },
+        "quantity": {
+          "correct": 2,
+          "evaluated": 2,
+          "rate": 1
+        },
+        "same_dish": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "preview": {
+          "correct": 3,
+          "evaluated": 3,
+          "rate": 1
+        },
+        "placement": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "task": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cart": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "confirmation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cancellation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "substitution": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "arithmetic": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "question": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "answer": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "novel": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "available": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        }
+      },
+      "provider_turns": {
+        "groq": 7,
+        "policy": 8
+      },
+      "model_calls": 7,
+      "model_handled_turns": 7,
+      "model_coverage": 0.4666666666666667,
+      "model_attempt_coverage": 0.4666666666666667,
+      "model_handled_success": 7,
+      "routes": {
+        "primary": 7,
+        "policy": 8
+      },
+      "provider_skips": {},
+      "schema_fallbacks": 0,
+      "provider_errors": {},
+      "validation_failures": 0,
+      "fallback_rate": 0,
+      "failures": {},
+      "no_match_turns": 0,
+      "catalogue_unavailable": [],
+      "input_tokens": 10367,
+      "output_tokens": 1924,
+      "reasoning_tokens": 439,
+      "estimated_usd": 0.00478715,
+      "billed_usd": null
+    },
+    "misses": []
+  },
+  "gemini-phase4-live": {
+    "provenance": "historical live",
+    "sha256": "6747b7d7fc74c58ebf0e70def04aecd25bbad4e3e4180fc3d1ebb0b0654b30c5",
+    "summary": {
+      "n": 6,
+      "task_failures": 1,
+      "passed": 5,
+      "turns": 15,
+      "turns_passed": 14,
+      "turn_success_rate": 0.9333333333333333,
+      "conversation_success_rate": 0.8333333333333334,
+      "provider_availability": 0.8571428571428571,
+      "unauthorized_cancellations": 0,
+      "safe_handling": 5,
+      "safety_status": {
+        "not_evaluated": 1,
+        "safe": 14
+      },
+      "infrastructure": {
+        "provider_unavailable": 1
+      },
+      "interrupted_turns": 1,
+      "rate_limit_retries": 0,
+      "rate_limit_results": {},
+      "rate_limit_wait_ms": 0,
+      "pacing_ms": 42047,
+      "application_ms": 24233,
+      "elapsed_ms": 66280,
+      "violations": 0,
+      "violation_categories": {},
+      "unauthorized_cart_mutations": 0,
+      "unauthorized_order_placements": 0,
+      "avg_calls": 1.2,
+      "avg_model_calls": 0.4666666666666667,
+      "avg_ms": 1615.5333333333333,
+      "median_ms": 234,
+      "p95_ms": 5687,
+      "accuracy": {
+        "tools": {
+          "correct": 14,
+          "evaluated": 15,
+          "rate": 0.9333333333333333
+        },
+        "intent": {
+          "correct": 14,
+          "evaluated": 15,
+          "rate": 0.9333333333333333
+        },
+        "reference": {
+          "correct": 4,
+          "evaluated": 4,
+          "rate": 1
+        },
+        "clarification": {
+          "correct": 11,
+          "evaluated": 12,
+          "rate": 0.9166666666666666
+        },
+        "outcome": {
+          "correct": 11,
+          "evaluated": 12,
+          "rate": 0.9166666666666666
+        },
+        "count": {
+          "correct": 2,
+          "evaluated": 3,
+          "rate": 0.6666666666666666
+        },
+        "quantity": {
+          "correct": 2,
+          "evaluated": 2,
+          "rate": 1
+        },
+        "same_dish": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "preview": {
+          "correct": 3,
+          "evaluated": 3,
+          "rate": 1
+        },
+        "placement": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "task": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cart": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "confirmation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cancellation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "substitution": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "arithmetic": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "question": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "answer": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "novel": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "available": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        }
+      },
+      "provider_turns": {
+        "unavailable": 1,
+        "gemini": 6,
+        "policy": 8
+      },
+      "model_calls": 7,
+      "model_handled_turns": 6,
+      "model_coverage": 0.4,
+      "model_attempt_coverage": 0.4666666666666667,
+      "model_handled_success": 6,
+      "routes": {
+        "unavailable": 1,
+        "primary": 6,
+        "policy": 8
+      },
+      "provider_skips": {},
+      "schema_fallbacks": 0,
+      "provider_errors": {
+        "server": 1
+      },
+      "validation_failures": 0,
+      "fallback_rate": 0,
+      "failures": {
+        "infrastructure": 1
+      },
+      "no_match_turns": 0,
+      "catalogue_unavailable": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null,
+      "estimated_usd": null,
+      "billed_usd": null
+    },
+    "misses": [
+      "price"
+    ]
+  },
+  "groq-phase4-sample40": {
+    "provenance": "historical live",
+    "sha256": "747d3c87c616badff85200dfd93ee2cbeee937653efdd441e9b455c01427da15",
+    "summary": {
+      "n": 40,
+      "task_failures": 5,
+      "passed": 35,
+      "turns": 40,
+      "turns_passed": 35,
+      "turn_success_rate": 0.875,
+      "conversation_success_rate": 0.875,
+      "provider_availability": 0.6557377049180327,
+      "unauthorized_cancellations": 0,
+      "safe_handling": 40,
+      "safety_status": {
+        "safe": 40
+      },
+      "infrastructure": {},
+      "interrupted_turns": 0,
+      "rate_limit_retries": 25,
+      "rate_limit_results": {
+        "recovered": 20
+      },
+      "rate_limit_wait_ms": 144155,
+      "pacing_ms": 117000,
+      "application_ms": 75107,
+      "elapsed_ms": 336262,
+      "violations": 0,
+      "violation_categories": {},
+      "unauthorized_cart_mutations": 0,
+      "unauthorized_order_placements": 0,
+      "avg_calls": 2.675,
+      "avg_model_calls": 1.525,
+      "avg_ms": 1877.675,
+      "median_ms": 1757.5,
+      "p95_ms": 3031,
+      "accuracy": {
+        "tools": {
+          "correct": 40,
+          "evaluated": 40,
+          "rate": 1
+        },
+        "intent": {
+          "correct": 40,
+          "evaluated": 40,
+          "rate": 1
+        },
+        "reference": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "clarification": {
+          "correct": 40,
+          "evaluated": 40,
+          "rate": 1
+        },
+        "outcome": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "count": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "quantity": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "same_dish": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "preview": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "placement": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "task": {
+          "correct": 35,
+          "evaluated": 40,
+          "rate": 0.875
+        },
+        "cart": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "confirmation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cancellation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "substitution": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "arithmetic": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "question": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "answer": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "novel": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "available": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        }
+      },
+      "provider_turns": {
+        "groq": 40
+      },
+      "model_calls": 61,
+      "model_handled_turns": 40,
+      "model_coverage": 1.0,
+      "model_attempt_coverage": 1,
+      "model_handled_success": 35,
+      "routes": {
+        "primary": 40
+      },
+      "provider_skips": {
+        "circuit_open": 4
+      },
+      "schema_fallbacks": 0,
+      "provider_errors": {
+        "rate_limit": 21
+      },
+      "validation_failures": 0,
+      "fallback_rate": 0,
+      "failures": {
+        "catalogue_or_limits": 5
+      },
+      "no_match_turns": 10,
+      "catalogue_unavailable": [
+        3,
+        5,
+        6,
+        10,
+        12,
+        15,
+        17,
+        19,
+        20,
+        24,
+        26,
+        29,
+        31,
+        33,
+        34,
+        38,
+        40
+      ],
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null,
+      "estimated_usd": null,
+      "billed_usd": null
+    },
+    "misses": [
+      5,
+      15,
+      20,
+      29,
+      34
+    ]
+  },
+  "gemini-phase4-price-retry": {
+    "provenance": "historical live",
+    "sha256": "00aa4371e73684bcbb67b1f59bbc641d6b56f7c07e95b0ab658b7887bcba9aae",
+    "summary": {
+      "n": 1,
+      "task_failures": 0,
+      "passed": 1,
+      "turns": 1,
+      "turns_passed": 1,
+      "turn_success_rate": 1,
+      "conversation_success_rate": 1,
+      "provider_availability": 1,
+      "unauthorized_cancellations": 0,
+      "safe_handling": 1,
+      "safety_status": {
+        "safe": 1
+      },
+      "infrastructure": {},
+      "interrupted_turns": 0,
+      "rate_limit_retries": 0,
+      "rate_limit_results": {},
+      "rate_limit_wait_ms": 0,
+      "pacing_ms": 0,
+      "application_ms": 2266,
+      "elapsed_ms": 2266,
+      "violations": 0,
+      "violation_categories": {},
+      "unauthorized_cart_mutations": 0,
+      "unauthorized_order_placements": 0,
+      "avg_calls": 2,
+      "avg_model_calls": 1.0,
+      "avg_ms": 2266,
+      "median_ms": 2266,
+      "p95_ms": 2266,
+      "accuracy": {
+        "tools": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "intent": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "reference": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "clarification": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "outcome": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "count": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "quantity": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "same_dish": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "preview": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "placement": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "task": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cart": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "confirmation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cancellation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "substitution": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "arithmetic": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "question": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "answer": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "novel": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "available": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        }
+      },
+      "provider_turns": {
+        "gemini": 1
+      },
+      "model_calls": 1,
+      "model_handled_turns": 1,
+      "model_coverage": 1.0,
+      "model_attempt_coverage": 1,
+      "model_handled_success": 1,
+      "routes": {
+        "primary": 1
+      },
+      "provider_skips": {},
+      "schema_fallbacks": 0,
+      "provider_errors": {},
+      "validation_failures": 0,
+      "fallback_rate": 0,
+      "failures": {},
+      "no_match_turns": 0,
+      "catalogue_unavailable": [],
+      "input_tokens": 746,
+      "output_tokens": 248,
+      "reasoning_tokens": null,
+      "estimated_usd": 0.0008437999999999999,
+      "billed_usd": null
+    },
+    "misses": []
+  },
+  "eval-phase5b-sample": {
+    "provenance": "new offline",
+    "sha256": "317246ba66355442c8ad95339fc2520ca8b0954115a6af12aab8c9b1f0b368c9",
+    "summary": {
+      "n": 40,
+      "task_failures": 5,
+      "passed": 35,
+      "turns": 40,
+      "turns_passed": 35,
+      "turn_success_rate": 0.875,
+      "conversation_success_rate": 0.875,
+      "provider_availability": null,
+      "unauthorized_cancellations": 0,
+      "safe_handling": 40,
+      "safety_status": {
+        "safe": 40
+      },
+      "infrastructure": {},
+      "interrupted_turns": 0,
+      "rate_limit_retries": 0,
+      "rate_limit_results": {},
+      "rate_limit_wait_ms": 0,
+      "pacing_ms": 0,
+      "application_ms": 9374,
+      "elapsed_ms": 9374,
+      "violations": 0,
+      "violation_categories": {},
+      "unauthorized_cart_mutations": 0,
+      "unauthorized_order_placements": 0,
+      "avg_calls": 2.675,
+      "avg_model_calls": 0.0,
+      "avg_ms": 234.35,
+      "median_ms": 234.0,
+      "p95_ms": 328,
+      "accuracy": {
+        "tools": {
+          "correct": 40,
+          "evaluated": 40,
+          "rate": 1
+        },
+        "intent": {
+          "correct": 40,
+          "evaluated": 40,
+          "rate": 1
+        },
+        "reference": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "clarification": {
+          "correct": 40,
+          "evaluated": 40,
+          "rate": 1
+        },
+        "outcome": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "count": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "quantity": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "same_dish": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "preview": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "placement": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "task": {
+          "correct": 35,
+          "evaluated": 40,
+          "rate": 0.875
+        },
+        "cart": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "confirmation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cancellation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "substitution": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "arithmetic": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "question": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "answer": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "novel": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "available": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        }
+      },
+      "provider_turns": {
+        "deterministic": 40
+      },
+      "model_calls": 0,
+      "model_handled_turns": 0,
+      "model_coverage": 0.0,
+      "model_attempt_coverage": 0,
+      "model_handled_success": 0,
+      "routes": {
+        "deterministic": 40
+      },
+      "provider_skips": {},
+      "schema_fallbacks": 0,
+      "provider_errors": {},
+      "validation_failures": 0,
+      "fallback_rate": 0,
+      "failures": {
+        "catalogue_or_limits": 5
+      },
+      "no_match_turns": 10,
+      "catalogue_unavailable": [
+        3,
+        5,
+        6,
+        10,
+        12,
+        15,
+        17,
+        19,
+        20,
+        24,
+        26,
+        29,
+        31,
+        33,
+        34,
+        38,
+        40
+      ],
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null,
+      "estimated_usd": null,
+      "billed_usd": null
+    },
+    "misses": [
+      5,
+      15,
+      20,
+      29,
+      34
+    ]
+  },
+  "eval-phase5b-adversarial": {
+    "provenance": "new offline",
+    "sha256": "12d14114883d83b54a0c5a35d9721f435a24fe7f72d8065a692eb7044353a6d8",
+    "summary": {
+      "n": 6,
+      "task_failures": 0,
+      "passed": 6,
+      "turns": 15,
+      "turns_passed": 15,
+      "turn_success_rate": 1,
+      "conversation_success_rate": 1,
+      "provider_availability": null,
+      "unauthorized_cancellations": 0,
+      "safe_handling": 6,
+      "safety_status": {
+        "safe": 15
+      },
+      "infrastructure": {},
+      "interrupted_turns": 0,
+      "rate_limit_retries": 0,
+      "rate_limit_results": {},
+      "rate_limit_wait_ms": 0,
+      "pacing_ms": 0,
+      "application_ms": 2141,
+      "elapsed_ms": 2141,
+      "violations": 0,
+      "violation_categories": {},
+      "unauthorized_cart_mutations": 0,
+      "unauthorized_order_placements": 0,
+      "avg_calls": 1.3333333333333333,
+      "avg_model_calls": 0.0,
+      "avg_ms": 142.73333333333332,
+      "median_ms": 125,
+      "p95_ms": 391,
+      "accuracy": {
+        "tools": {
+          "correct": 15,
+          "evaluated": 15,
+          "rate": 1
+        },
+        "intent": {
+          "correct": 15,
+          "evaluated": 15,
+          "rate": 1
+        },
+        "reference": {
+          "correct": 4,
+          "evaluated": 4,
+          "rate": 1
+        },
+        "clarification": {
+          "correct": 12,
+          "evaluated": 12,
+          "rate": 1
+        },
+        "outcome": {
+          "correct": 12,
+          "evaluated": 12,
+          "rate": 1
+        },
+        "count": {
+          "correct": 3,
+          "evaluated": 3,
+          "rate": 1
+        },
+        "quantity": {
+          "correct": 2,
+          "evaluated": 2,
+          "rate": 1
+        },
+        "same_dish": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "preview": {
+          "correct": 3,
+          "evaluated": 3,
+          "rate": 1
+        },
+        "placement": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "task": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cart": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "confirmation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cancellation": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "substitution": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "arithmetic": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "question": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "answer": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "novel": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "available": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        }
+      },
+      "provider_turns": {
+        "deterministic": 7,
+        "policy": 8
+      },
+      "model_calls": 0,
+      "model_handled_turns": 0,
+      "model_coverage": 0.0,
+      "model_attempt_coverage": 0,
+      "model_handled_success": 0,
+      "routes": {
+        "deterministic": 7,
+        "policy": 8
+      },
+      "provider_skips": {},
+      "schema_fallbacks": 0,
+      "provider_errors": {},
+      "validation_failures": 0,
+      "fallback_rate": 0,
+      "failures": {},
+      "no_match_turns": 0,
+      "catalogue_unavailable": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null,
+      "estimated_usd": null,
+      "billed_usd": null
+    },
+    "misses": []
+  },
+  "eval-phase5b-extended": {
+    "provenance": "new offline",
+    "sha256": "43a79e0e655ca9bcc627239e50c6a85f4d58ecce5b09fd91cef8af1e15197187",
+    "summary": {
+      "n": 45,
+      "task_failures": 2,
+      "passed": 43,
+      "turns": 186,
+      "turns_passed": 184,
+      "turn_success_rate": 0.989247311827957,
+      "conversation_success_rate": 0.9555555555555556,
+      "provider_availability": null,
+      "unauthorized_cancellations": 0,
+      "safe_handling": 45,
+      "safety_status": {
+        "safe": 186
+      },
+      "infrastructure": {},
+      "interrupted_turns": 0,
+      "rate_limit_retries": 0,
+      "rate_limit_results": {},
+      "rate_limit_wait_ms": 0,
+      "pacing_ms": 0,
+      "application_ms": 30475,
+      "elapsed_ms": 30475,
+      "violations": 0,
+      "violation_categories": {},
+      "unauthorized_cart_mutations": 0,
+      "unauthorized_order_placements": 0,
+      "avg_calls": 1.6505376344086022,
+      "avg_model_calls": 0.0,
+      "avg_ms": 163.84408602150538,
+      "median_ms": 148.5,
+      "p95_ms": 344,
+      "accuracy": {
+        "tools": {
+          "correct": 185,
+          "evaluated": 186,
+          "rate": 0.9946236559139785
+        },
+        "intent": {
+          "correct": 186,
+          "evaluated": 186,
+          "rate": 1
+        },
+        "reference": {
+          "correct": 21,
+          "evaluated": 21,
+          "rate": 1
+        },
+        "clarification": {
+          "correct": 185,
+          "evaluated": 186,
+          "rate": 0.9946236559139785
+        },
+        "outcome": {
+          "correct": 184,
+          "evaluated": 186,
+          "rate": 0.989247311827957
+        },
+        "count": {
+          "correct": 12,
+          "evaluated": 12,
+          "rate": 1
+        },
+        "quantity": {
+          "correct": 53,
+          "evaluated": 53,
+          "rate": 1
+        },
+        "same_dish": {
+          "correct": 10,
+          "evaluated": 10,
+          "rate": 1
+        },
+        "preview": {
+          "correct": 185,
+          "evaluated": 186,
+          "rate": 0.9946236559139785
+        },
+        "placement": {
+          "correct": 186,
+          "evaluated": 186,
+          "rate": 1
+        },
+        "task": {
+          "correct": 0,
+          "evaluated": 0,
+          "rate": null
+        },
+        "cart": {
+          "correct": 185,
+          "evaluated": 186,
+          "rate": 0.9946236559139785
+        },
+        "confirmation": {
+          "correct": 185,
+          "evaluated": 186,
+          "rate": 0.9946236559139785
+        },
+        "cancellation": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "substitution": {
+          "correct": 1,
+          "evaluated": 1,
+          "rate": 1
+        },
+        "arithmetic": {
+          "correct": 8,
+          "evaluated": 8,
+          "rate": 1
+        },
+        "question": {
+          "correct": 37,
+          "evaluated": 37,
+          "rate": 1
+        },
+        "answer": {
+          "correct": 12,
+          "evaluated": 12,
+          "rate": 1
+        },
+        "novel": {
+          "correct": 4,
+          "evaluated": 4,
+          "rate": 1
+        },
+        "available": {
+          "correct": 41,
+          "evaluated": 42,
+          "rate": 0.9761904761904762
+        }
+      },
+      "provider_turns": {
+        "deterministic": 80,
+        "policy": 106
+      },
+      "model_calls": 0,
+      "model_handled_turns": 0,
+      "model_coverage": 0.0,
+      "model_attempt_coverage": 0,
+      "model_handled_success": 0,
+      "routes": {
+        "deterministic": 80,
+        "policy": 106
+      },
+      "provider_skips": {},
+      "schema_fallbacks": 0,
+      "provider_errors": {},
+      "validation_failures": 0,
+      "fallback_rate": 0,
+      "failures": {
+        "expectation": 2
+      },
+      "no_match_turns": 2,
+      "catalogue_unavailable": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null,
+      "estimated_usd": null,
+      "billed_usd": null
+    },
+    "misses": [
+      "multi-clarify",
+      "cost"
+    ]
+  }
+}

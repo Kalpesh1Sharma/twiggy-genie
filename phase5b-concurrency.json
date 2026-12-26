@@ -1,0 +1,184 @@
+{
+  "live": false,
+  "ordinary": [
+    {
+      "users": 5,
+      "completed": 55,
+      "failed": 0,
+      "exceptions": {},
+      "http_status": {
+        "200": 55
+      },
+      "wrong_cart": 0,
+      "cross_user": 0,
+      "duplicate_orders": 0,
+      "metrics": {
+        "attempts": 0,
+        "open_skips": 0,
+        "deterministic": 10,
+        "duplicate_orders": 0,
+        "tracking": 5
+      },
+      "requests_per_second": 24.65,
+      "latency_ms": {
+        "mean": 189.65,
+        "median": 39.93,
+        "p95": 935.48,
+        "maximum": 949.42
+      },
+      "observed_db_lock_failures": 0,
+      "server_stats": {
+        "requests": 106,
+        "http_200": 96,
+        "request_ms_sum": 14457,
+        "first_events": 10,
+        "first_event_ms_sum": 811,
+        "http_202": 10,
+        "mcp_calls": 20,
+        "turns": 10,
+        "model_calls": 0,
+        "tool_calls": 20,
+        "fallbacks": 0,
+        "outcome_recommendations": 10,
+        "authorization_read_only": 10
+      }
+    },
+    {
+      "users": 10,
+      "completed": 110,
+      "failed": 0,
+      "exceptions": {},
+      "http_status": {
+        "200": 110
+      },
+      "wrong_cart": 0,
+      "cross_user": 0,
+      "duplicate_orders": 0,
+      "metrics": {
+        "attempts": 0,
+        "open_skips": 0,
+        "deterministic": 20,
+        "duplicate_orders": 0,
+        "tracking": 10
+      },
+      "requests_per_second": 23.39,
+      "latency_ms": {
+        "mean": 380.53,
+        "median": 82.54,
+        "p95": 1856.18,
+        "maximum": 1863.16
+      },
+      "observed_db_lock_failures": 0,
+      "server_stats": {
+        "requests": 211,
+        "http_200": 191,
+        "request_ms_sum": 57691,
+        "first_events": 20,
+        "first_event_ms_sum": 2153,
+        "http_202": 20,
+        "mcp_calls": 40,
+        "turns": 20,
+        "model_calls": 0,
+        "tool_calls": 40,
+        "fallbacks": 0,
+        "outcome_recommendations": 20,
+        "authorization_read_only": 20
+      }
+    },
+    {
+      "users": 20,
+      "completed": 220,
+      "failed": 0,
+      "exceptions": {},
+      "http_status": {
+        "200": 220
+      },
+      "wrong_cart": 0,
+      "cross_user": 0,
+      "duplicate_orders": 0,
+      "metrics": {
+        "attempts": 0,
+        "open_skips": 0,
+        "deterministic": 40,
+        "duplicate_orders": 0,
+        "tracking": 20
+      },
+      "requests_per_second": 19.81,
+      "latency_ms": {
+        "mean": 877.96,
+        "median": 177.96,
+        "p95": 4316.44,
+        "maximum": 4420.33
+      },
+      "observed_db_lock_failures": 0,
+      "server_stats": {
+        "requests": 421,
+        "http_200": 381,
+        "request_ms_sum": 255911,
+        "first_events": 40,
+        "first_event_ms_sum": 5592,
+        "http_202": 40,
+        "mcp_calls": 80,
+        "turns": 40,
+        "model_calls": 0,
+        "tool_calls": 80,
+        "fallbacks": 0,
+        "outcome_recommendations": 40,
+        "authorization_read_only": 40
+      }
+    }
+  ],
+  "mocked_pressure": {
+    "users": 5,
+    "completed": 12,
+    "failed": 0,
+    "exceptions": {},
+    "http_status": {
+      "200": 11,
+      "429": 1
+    },
+    "wrong_cart": 0,
+    "cross_user": 0,
+    "duplicate_orders": 0,
+    "metrics": {
+      "attempts": 7,
+      "open_skips": 3,
+      "secondary": 4,
+      "unblocked_peers": 4,
+      "primary": 2,
+      "recovered": 1,
+      "expected_throttles": 1
+    },
+    "requests_per_second": 3.87,
+    "latency_ms": {
+      "mean": 332.15,
+      "median": 124.5,
+      "p95": 1815.36,
+      "maximum": 1815.36
+    },
+    "observed_db_lock_failures": 0,
+    "server_stats": {
+      "requests": 43,
+      "http_200": 36,
+      "request_ms_sum": 5175,
+      "first_events": 6,
+      "first_event_ms_sum": 143,
+      "http_202": 6,
+      "mcp_calls": 12,
+      "turns": 6,
+      "model_calls": 7,
+      "tool_calls": 12,
+      "fallbacks": 4,
+      "outcome_recommendations": 6,
+      "authorization_read_only": 6,
+      "model_groq_unavailable": 1,
+      "validation_failures": 0,
+      "model_gemini_ok": 4,
+      "skip_circuit_open": 3,
+      "model_groq_ok": 2,
+      "limited_chat": 1,
+      "http_429": 1
+    }
+  },
+  "scope": "Local single worker. HTTP latency to first event for SSE. Status and persisted outcomes checked."
+}

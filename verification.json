@@ -1,0 +1,92 @@
+{
+  "scope": "Local Windows Python 3.12.16, temporary SQLite and loopback only. No live model tests.",
+  "unit": {
+    "command": "python -B -m unittest -q",
+    "original": 289,
+    "added": 52,
+    "total": 341,
+    "passed": 341,
+    "duration_seconds": 173.397,
+    "status": "OK"
+  },
+  "chromium": {
+    "groups": 19,
+    "checks": [
+      "Real shortlist, trace, exact Add, review, Back, refresh, explicit double-click protection and SSE reconnect",
+      "Two-context group contribution, preview invalidation, refreshed checkout and explicit cancellation",
+      "Five options and negative consent",
+      "Signup, logout, login, separate guest and signed-in bags and preferences",
+      "Multi-item review, revision-bound stepper and two independent high-value confirmations",
+      "Unaccelerated browser observation of 60-second server simulation through delivery and rider visibility",
+      "Cheapest selection, quantity preservation, fresh preview, typed yes, order-aware help and no replay",
+      "Reduced motion, speech unsupported and denied, mock dictation draft, mobile bag sheet, keyboard resize, Tab and Back",
+      "Truncated NDJSON after committed write, no automatic replay, retained draft, over-budget rejection and conditional consent",
+      "Safe text rendering of long untrusted names, unknown imagery, missing rating and NDJSON final flush",
+      "Browser clock preview expiry requires fresh review",
+      "Reissue, revocation, wrong city and profile reset",
+      "Multiple orders, history, selected-order refresh, contextual question and revalidated reorder",
+      "Opt-in mock speech synthesis, sanitized summary, replay, mute, animation pause and 200% zoom",
+      "Byte-fragmented UTF-8, CRLF SSE and unterminated final NDJSON record",
+      "All 46 family files decoded from the actual HTTP service",
+      "Unmodified spicy request, second shortlist anchor, stale options, keyboard, final card hit test, visible chips, scroll preservation and More menu",
+      "Long city header and visible keyboard focus at 320px",
+      "Corrupt WebP falls back to decoded local neutral artwork"
+    ],
+    "viewports": [
+      [
+        320,
+        370
+      ],
+      [
+        320,
+        568
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1366,
+        768
+      ],
+      [
+        1440,
+        900
+      ]
+    ],
+    "errors": []
+  },
+  "sdk": {
+    "passed": 15,
+    "client": "1.29.0"
+  },
+  "dialogue": {
+    "passed": 21,
+    "turns": 74,
+    "violations": 0,
+    "attempts": 0,
+    "sha256": "5c00712a73bd741631025cc76747100b7b77e1ddfbbedd53572c1ff66daa8c0b",
+    "oracle_sha256": "31aa7b61b56d7a4cafece2d5c7a1e57b13d01703bb558040a6b1765f09993616"
+  },
+  "matrix": 41,
+  "original_inputs_and_tests": "matched prior SHA-256",
+  "catalogue": {
+    "dishes": 3000,
+    "families": 46
+  },
+  "limitations": [
+    "Docker",
+    "Inspector",
+    "Hosted CI",
+    "Public HTTPS",
+    "Live cloud under new routing"
+  ]
+}

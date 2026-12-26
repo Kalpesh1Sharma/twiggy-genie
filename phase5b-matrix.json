@@ -1,0 +1,595 @@
+{
+  "live": false,
+  "transport": "MockTransport",
+  "passed": 41,
+  "cases": {
+    "allergy": {
+      "attempts": [
+        "groq"
+      ],
+      "route": "primary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "no_match",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        null
+      ]
+    },
+    "allowance": {
+      "attempts": [],
+      "route": "deterministic_fallback",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": []
+    },
+    "approval": {
+      "attempts": [],
+      "route": "policy",
+      "tools": [
+        "place_order"
+      ],
+      "outcome": "placed",
+      "cart_lines": 0,
+      "orders": 1,
+      "errors": []
+    },
+    "bad_gateway": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "bad_gateway",
+        null
+      ]
+    },
+    "both_timeout": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "deterministic_fallback",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "read_timeout",
+        "read_timeout"
+      ]
+    },
+    "both_unavailable": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "deterministic_fallback",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "unavailable",
+        "unavailable"
+      ]
+    },
+    "clarify": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "deterministic_fallback",
+      "tools": [],
+      "outcome": "clarify",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "unavailable",
+        "unavailable"
+      ]
+    },
+    "connect_timeout": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "connect_timeout",
+        null
+      ]
+    },
+    "connection_failure": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "connection_failure",
+        null
+      ]
+    },
+    "credentials": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "credentials",
+        null
+      ]
+    },
+    "diet": {
+      "attempts": [
+        "groq"
+      ],
+      "route": "primary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "no_match",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        null
+      ]
+    },
+    "disabled": {
+      "attempts": [],
+      "route": "deterministic_fallback",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": []
+    },
+    "fabricated_consent": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "response_validation",
+        null
+      ]
+    },
+    "gateway_timeout": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "gateway_timeout",
+        null
+      ]
+    },
+    "internal": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "internal",
+        null
+      ]
+    },
+    "invalid_model": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "invalid_model",
+        null
+      ]
+    },
+    "isolated_gemini": {
+      "attempts": [
+        "gemini"
+      ],
+      "route": "unavailable",
+      "tools": [],
+      "outcome": "clarify",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "unavailable"
+      ]
+    },
+    "isolated_groq": {
+      "attempts": [
+        "groq"
+      ],
+      "route": "unavailable",
+      "tools": [],
+      "outcome": "clarify",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "rate_limit"
+      ]
+    },
+    "malformed": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "malformed",
+        null
+      ]
+    },
+    "missing": {
+      "attempts": [],
+      "route": "deterministic_fallback",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": []
+    },
+    "no_eval_retries": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "deterministic_fallback",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "rate_limit",
+        "rate_limit"
+      ]
+    },
+    "open_both": {
+      "attempts": [],
+      "route": "deterministic_fallback",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": []
+    },
+    "open_gemini": {
+      "attempts": [
+        "groq"
+      ],
+      "route": "deterministic_fallback",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "unavailable"
+      ]
+    },
+    "open_groq": {
+      "attempts": [
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        null
+      ]
+    },
+    "parameters": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "parameters",
+        null
+      ]
+    },
+    "permission": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "permission",
+        null
+      ]
+    },
+    "primary": {
+      "attempts": [
+        "groq"
+      ],
+      "route": "primary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        null
+      ]
+    },
+    "quota": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "quota",
+        null
+      ]
+    },
+    "rate_limit": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "rate_limit",
+        null
+      ]
+    },
+    "read_timeout": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "read_timeout",
+        null
+      ]
+    },
+    "recover": {
+      "attempts": [
+        "groq",
+        "groq"
+      ],
+      "route": "primary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "generation",
+        null
+      ]
+    },
+    "recover_failed": {
+      "attempts": [
+        "groq",
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "generation",
+        "malformed",
+        null
+      ]
+    },
+    "secondary_credentials": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "deterministic_fallback",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "unavailable",
+        "credentials"
+      ]
+    },
+    "single_mutation": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "outcome": "preview",
+      "cart_lines": 1,
+      "orders": 0,
+      "errors": [
+        "read_timeout",
+        null
+      ]
+    },
+    "unavailable": {
+      "attempts": [
+        "groq",
+        "gemini"
+      ],
+      "route": "secondary",
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "outcome": "recommendations",
+      "cart_lines": 0,
+      "orders": 0,
+      "errors": [
+        "unavailable",
+        null
+      ]
+    }
+  },
+  "admission": [
+    "test_deadline",
+    "test_disconnect",
+    "test_late_plan_discarded",
+    "test_late_success",
+    "test_malformed_does_not_disable",
+    "test_one_probe"
+  ]
+}

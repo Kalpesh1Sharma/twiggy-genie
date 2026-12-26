@@ -1,0 +1,11 @@
+* -text
+# Frozen datasets, fixtures and assets are verified byte-for-byte.
+data/** -text
+static/** -text
+challenge-v1.json -text
+dialogue_challenge.py -text
+mcp_challenge.py -text
+evaluate.py -text
+sample-spec.json -text
+phase2.json -text
+adversarial.json -text

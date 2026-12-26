@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <title>Twiggy Genie · Food ordering</title>
+    <meta name="theme-color" content="#fffbf6" />
+    <link rel="icon" href="/static/assets/logo.svg" />
+    <link rel="stylesheet" href="/static/assets/tokens.css" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script type="module" src="/static/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main">
+        <a href="#welcome" class="brand"
+          ><img src="/static/assets/logo.svg" alt="" />Twiggy Genie</a
+        >
+        <button id="city" aria-label="Delivery settings">
+          <span data-icon="pin"></span><span id="cityText">City</span
+          ><span data-icon="down"></span>
+        </button>
+        <div class="spacer"></div>
+        <button id="orders"><span data-icon="bag"></span>Orders</button>
+        <button id="account" aria-label="Account and preferences">
+          <span data-icon="person"></span>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section id="welcome" class="screen" hidden>
+        <div class="hero">
+          <img
+            class="mascot"
+            data-pose=""
+            alt=""
+            src="/static/assets/genie.svg"
+          />
+          <h1 id="greeting">What are you craving?</h1>
+          <p>Tell me your budget, taste or dietary needs.</p>
+          <div id="welcomeInput"></div>
+          <div class="chips" id="suggestions"></div>
+        </div>
+        <h2 id="pickHeading" class="ruled">Finding local picks…</h2>
+        <div id="picks" class="grid"></div>
+        <footer>
+          Food images are illustrative.
+          <button class="link" id="motion"></button
+          ><a href="#chat" id="resume">Open chat</a>
+        </footer>
+      </section>
+      <section id="chat" class="screen" hidden>
+        <div id="thread">
+          <h1 class="sr">Chat with Genie</h1>
+          <div
+            id="log"
+            tabindex="0"
+            aria-label="Chat messages"
+            aria-busy="false"
+          ></div>
+          <div id="bottom">
+            <button id="jump" hidden>Latest message ↓</button>
+            <div class="chips" id="quick"></div>
+            <div id="chatInput"></div>
+            <button id="dock"></button>
+          </div>
+        </div>
+        <aside id="rail" aria-label="Your bag"></aside>
+      </section>
+      <section id="review" class="screen" hidden>
+        <a class="back" href="#chat"
+          ><span data-icon="back"></span> Back to chat</a
+        >
+        <div class="reviewHero">
+          <img class="mascot" data-pose="review" alt="" />
+          <h1 class="flourish">Review your order</h1>
+        </div>
+        <div id="checkout"></div>
+      </section>
+      <section id="tracking" class="screen" hidden>
+        <h1 class="flourish" id="headline">Checking your order…</h1>
+        <p id="reference"></p>
+        <div class="trackGrid">
+          <div
+            id="mapPanel"
+            role="img"
+            aria-label="Illustrated simulated delivery route, not live GPS"
+          >
+            <div id="map"></div>
+            <span class="badge" id="mapStatus"></span
+            ><span class="badge simulation">Simulated delivery</span>
+          </div>
+          <article id="progress" class="panel"></article>
+        </div>
+        <div id="ask">
+          <img class="mascot" data-pose="" alt="" />
+          <div id="trackingInput"></div>
+        </div>
+      </section>
+      <div id="loading" role="status">Getting your table ready…</div>
+    </main>
+    <dialog id="sheet" aria-labelledby="sheetTitle">
+      <div class="between sheetHead">
+        <h2 id="sheetTitle"></h2>
+        <button id="close" aria-label="Close">
+          <span data-icon="close"></span>
+        </button>
+      </div>
+      <div id="content"></div>
+      <p id="problem" role="alert"></p>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <div class="sr" id="announce" aria-live="polite"></div>
+    <noscript>Enable JavaScript to use Twiggy Genie.</noscript>
+  </body>
+</html>

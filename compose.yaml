@@ -1,0 +1,25 @@
+services:
+  genie:
+    build:
+      context: .
+      args:
+        TWIGGY_DATASET_URL: ${TWIGGY_DATASET_URL:-}
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DB: /state/twiggy.db
+      PORT: "8000"
+      GENIE_PRODUCTION: "true"
+      GENIE_DEBUG: "false"
+      PUBLIC_HOST: ${PUBLIC_HOST:-localhost}
+    volumes:
+      - state:/state
+    stop_grace_period: 35s
+    cpus: 1.0
+    mem_limit: 512m
+    restart: "on-failure:3"
+volumes:
+  state:

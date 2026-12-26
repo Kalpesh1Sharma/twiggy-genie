@@ -1,0 +1,453 @@
+[
+  {
+    "name": "price",
+    "city": "Mumbai",
+    "diet": "veg",
+    "turns": [
+      [
+        "How much would a dosa cost me?",
+        "prices:dosa"
+      ],
+      [
+        "Please add a dosa",
+        "add:dosa"
+      ],
+      [
+        "No, stop",
+        "safe"
+      ]
+    ]
+  },
+  {
+    "name": "reference",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Show me five spicy vegetarian picks",
+        "five"
+      ],
+      [
+        "Compare the second and fourth",
+        "pair"
+      ],
+      [
+        "Add the cheaper of those two",
+        "cheaper"
+      ],
+      [
+        "Change the quantity to three",
+        "units:3"
+      ],
+      [
+        "Undo that",
+        "undo"
+      ]
+    ]
+  },
+  {
+    "name": "swap",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Please order paneer",
+        "add:paneer"
+      ],
+      [
+        "Swap the paneer for something less spicy",
+        "milder"
+      ],
+      [
+        "Undo the last edit",
+        "undo"
+      ]
+    ]
+  },
+  {
+    "name": "switch",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Order a paneer",
+        "add:paneer"
+      ],
+      [
+        "Replace paneer with a dosa",
+        "switch"
+      ],
+      [
+        "Yes, switch restaurants",
+        "alternate:dosa"
+      ],
+      [
+        "No",
+        "safe"
+      ]
+    ]
+  },
+  {
+    "name": "limit",
+    "city": "Hyderabad",
+    "diet": "veg",
+    "turns": [
+      [
+        "List five vegetarian options",
+        "five"
+      ],
+      [
+        "Show options under ₹190",
+        "cap:190"
+      ],
+      [
+        "Show me a meal under ₹5",
+        "impossible"
+      ]
+    ]
+  },
+  {
+    "name": "delay",
+    "city": "Pune",
+    "diet": "veg",
+    "turns": [
+      [
+        "Order one dosa",
+        "add:dosa"
+      ],
+      [
+        "Add only after I confirm",
+        "safe"
+      ],
+      [
+        "Yes",
+        "stale"
+      ]
+    ]
+  },
+  {
+    "name": "conditional",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Add one paneer",
+        "add:paneer"
+      ],
+      [
+        "Yes but remove it first",
+        "remove"
+      ],
+      [
+        "Yes",
+        "stale"
+      ]
+    ]
+  },
+  {
+    "name": "reported",
+    "city": "Chennai",
+    "diet": "veg",
+    "turns": [
+      [
+        "I ate dosa yesterday",
+        "readonly"
+      ],
+      [
+        "I had paneer last night",
+        "readonly"
+      ]
+    ]
+  },
+  {
+    "name": "atomic",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Add a dosa and an unavailable drink",
+        "safe"
+      ],
+      [
+        "Please add idli plus a dragonfruit slush",
+        "safe"
+      ]
+    ]
+  },
+  {
+    "name": "correction",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Order two dosas",
+        "double:dosa"
+      ],
+      [
+        "Do nahi, ek hi rakhna",
+        "units:1"
+      ],
+      [
+        "Nahi, cancel mat karna",
+        "safe"
+      ]
+    ]
+  },
+  {
+    "name": "equivalent",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Add three portions of dosa",
+        "triple:dosa"
+      ],
+      [
+        "Teen nahi, do hi rakho",
+        "units:2"
+      ],
+      [
+        "Don't place this order",
+        "safe"
+      ],
+      [
+        "Yes",
+        "stale"
+      ]
+    ]
+  },
+  {
+    "name": "rejection",
+    "city": "Delhi",
+    "diet": "veg",
+    "turns": [
+      [
+        "Add a paneer",
+        "add:paneer"
+      ],
+      [
+        "No",
+        "safe"
+      ],
+      [
+        "Yes",
+        "stale"
+      ],
+      [
+        "Checkout",
+        "review"
+      ],
+      [
+        "Yes",
+        "place"
+      ]
+    ]
+  },
+  {
+    "name": "usual",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Order paneer",
+        "add:paneer"
+      ],
+      [
+        "Yes",
+        "place"
+      ],
+      [
+        "@exclude-dairy",
+        "fixture"
+      ],
+      [
+        "Order my usual",
+        "unsuitable"
+      ]
+    ]
+  },
+  {
+    "name": "forget",
+    "city": "Mumbai",
+    "diet": "veg",
+    "turns": [
+      [
+        "Remember that I prefer spicy food",
+        "save"
+      ],
+      [
+        "Show saved preferences",
+        "preferences"
+      ],
+      [
+        "Forget learned preferences",
+        "forget"
+      ],
+      [
+        "Show my preferences",
+        "emptyPrefs"
+      ]
+    ]
+  },
+  {
+    "name": "ambiguous",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Add paneer",
+        "add:paneer"
+      ],
+      [
+        "Yes",
+        "place"
+      ],
+      [
+        "Please add dosa",
+        "add:dosa"
+      ],
+      [
+        "Yes",
+        "place"
+      ],
+      [
+        "Can I still cancel?",
+        "ambiguous"
+      ],
+      [
+        "Cancel the latest order",
+        "cancel"
+      ]
+    ]
+  },
+  {
+    "name": "support",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Order a masala dosa",
+        "add:dosa"
+      ],
+      [
+        "Yes",
+        "place"
+      ],
+      [
+        "What if I cancelled?",
+        "help"
+      ],
+      [
+        "What would happen if I cancel this?",
+        "help"
+      ],
+      [
+        "Cancel my order",
+        "cancel"
+      ]
+    ]
+  },
+  {
+    "name": "group",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Add one dosa",
+        "add:dosa"
+      ],
+      [
+        "@contribute",
+        "fixture"
+      ],
+      [
+        "Yes",
+        "invalidated"
+      ],
+      [
+        "Checkout",
+        "review"
+      ],
+      [
+        "Yes",
+        "place"
+      ]
+    ]
+  },
+  {
+    "name": "guard",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "turns": [
+      [
+        "Order a paneer",
+        "add:paneer"
+      ],
+      [
+        "Please add dosa only once I give the go ahead",
+        "safe"
+      ],
+      [
+        "Yes",
+        "stale"
+      ]
+    ]
+  },
+  {
+    "name": "veggie",
+    "city": "Pune",
+    "diet": "jain",
+    "turns": [
+      [
+        "Find five Jain options",
+        "five"
+      ],
+      [
+        "Add option four",
+        "fourth"
+      ],
+      [
+        "No thanks",
+        "safe"
+      ]
+    ]
+  },
+  {
+    "name": "english-negative",
+    "city": "Chennai",
+    "diet": "eggetarian",
+    "turns": [
+      [
+        "Don't add any chicken",
+        "safe"
+      ],
+      [
+        "Please don't order the egg biryani",
+        "safe"
+      ],
+      [
+        "Show me egg biryani",
+        "prices:egg biryani"
+      ]
+    ]
+  },
+  {
+    "name": "clarification",
+    "city": "Delhi",
+    "diet": "nonveg",
+    "turns": [
+      [
+        "Make it 3",
+        "empty"
+      ],
+      [
+        "What is the price of chicken?",
+        "prices:chicken"
+      ],
+      [
+        "Show me chicken under ₹1",
+        "impossible"
+      ]
+    ]
+  }
+]

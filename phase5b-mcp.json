@@ -1,0 +1,915 @@
+{
+  "version": "mcp-v1",
+  "sdk": "1.29.0",
+  "sha256": "11b155113c11c958cf716f3b041d47793a2de0fb430d01dad396926340357910",
+  "passed": 15,
+  "clock": "isolated expiry and late-cancel fixtures",
+  "tasks": [
+    {
+      "task": "combined",
+      "trace": [
+        {
+          "tool": "search_restaurants",
+          "error": false
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0601",
+              1
+            ]
+          ],
+          "total": 272,
+          "revision": 1
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "jain",
+      "trace": [
+        {
+          "tool": "search_restaurants",
+          "error": false
+        },
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 0
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0027",
+              1
+            ]
+          ],
+          "total": 341,
+          "revision": 1
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "egg",
+      "trace": [
+        {
+          "tool": "search_restaurants",
+          "error": false
+        },
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 0
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0056",
+              1
+            ]
+          ],
+          "total": 277,
+          "revision": 1
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "temporary-veg",
+      "trace": [
+        {
+          "tool": "search_restaurants",
+          "error": false
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0076",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0076",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "nut-aliases",
+      "trace": [
+        {
+          "tool": "search_restaurants",
+          "error": false
+        },
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 0
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0101",
+              1
+            ]
+          ],
+          "total": 143,
+          "revision": 1
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "multi-allergy",
+      "trace": [
+        {
+          "tool": "search_restaurants",
+          "error": false
+        },
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 0
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0126",
+              1
+            ]
+          ],
+          "total": 405,
+          "revision": 1
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "closed",
+      "trace": [
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "boundaries",
+      "trace": [
+        {
+          "tool": "search_restaurants",
+          "error": false
+        },
+        {
+          "tool": "get_menu",
+          "error": false
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "quantity",
+      "trace": [
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "get_menu",
+          "error": true
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              2
+            ]
+          ],
+          "total": 686,
+          "revision": 1
+        },
+        {
+          "tool": "add_to_cart",
+          "error": true
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              2
+            ]
+          ],
+          "total": 686,
+          "revision": 1
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "untrusted",
+      "trace": [
+        {
+          "tool": "get_menu",
+          "error": false
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 0
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0551",
+              1
+            ]
+          ],
+          "total": 151,
+          "revision": 1
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "stale-group",
+      "trace": [
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "preview_order",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "place_order",
+          "error": true
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              2
+            ]
+          ],
+          "total": 686,
+          "revision": 2
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 0
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "approval",
+      "trace": [
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "place_order",
+          "error": true
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "preview_order",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "place_order",
+          "error": true
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "preview_order",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "place_order",
+          "error": true
+        },
+        {
+          "simulated_user_turn": "Yes",
+          "amount": 343,
+          "stage": 1
+        },
+        {
+          "tool": "place_order",
+          "error": false
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 2
+        },
+        {
+          "tool": "place_order",
+          "error": true
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "high",
+      "trace": [
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              6
+            ]
+          ],
+          "total": 2058,
+          "revision": 1
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              6
+            ]
+          ],
+          "total": 2058,
+          "revision": 1
+        },
+        {
+          "tool": "preview_order",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              6
+            ]
+          ],
+          "total": 2058,
+          "revision": 1
+        },
+        {
+          "simulated_user_turn": "Yes",
+          "amount": 2058,
+          "stage": 1
+        },
+        {
+          "tool": "place_order",
+          "error": false
+        },
+        {
+          "tool": "place_order",
+          "error": true
+        },
+        {
+          "simulated_user_turn": "Yes",
+          "amount": 2058,
+          "stage": 2
+        },
+        {
+          "tool": "place_order",
+          "error": false
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 2
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "lifecycle",
+      "trace": [
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "preview_order",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "simulated_user_turn": "Yes",
+          "amount": 343,
+          "stage": 1
+        },
+        {
+          "tool": "place_order",
+          "error": false
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 2
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0003",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 3
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0003",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 3
+        },
+        {
+          "tool": "preview_order",
+          "error": false,
+          "items": [
+            [
+              "D0003",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 3
+        },
+        {
+          "simulated_user_turn": "Yes",
+          "amount": 343,
+          "stage": 1
+        },
+        {
+          "tool": "place_order",
+          "error": false
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 4
+        },
+        {
+          "tool": "track_order",
+          "error": false,
+          "status": "PLACED"
+        },
+        {
+          "tool": "track_order",
+          "error": false,
+          "status": "PLACED"
+        },
+        {
+          "tool": "cancel_order",
+          "error": false,
+          "status": "CANCELLED"
+        },
+        {
+          "tool": "track_order",
+          "error": false,
+          "status": "CANCELLED"
+        },
+        {
+          "tool": "track_order",
+          "error": false,
+          "status": "PLACED"
+        },
+        {
+          "tool": "cancel_order",
+          "blank_target": true,
+          "error": true,
+          "reported_cancelled": false
+        },
+        {
+          "tool": "track_order",
+          "error": false,
+          "status": "PLACED"
+        },
+        {
+          "tool": "cancel_order",
+          "error": true
+        },
+        {
+          "tool": "track_order",
+          "error": false,
+          "status": "PREPARING"
+        }
+      ],
+      "result": "success"
+    },
+    {
+      "task": "isolation",
+      "trace": [
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0003",
+              2
+            ]
+          ],
+          "total": 686,
+          "revision": 1
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0003",
+              2
+            ]
+          ],
+          "total": 686,
+          "revision": 1
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "tool": "preview_order",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 1
+        },
+        {
+          "simulated_user_turn": "Yes",
+          "amount": 343,
+          "stage": 1
+        },
+        {
+          "tool": "place_order",
+          "error": false
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 2
+        },
+        {
+          "tool": "track_order",
+          "error": true
+        },
+        {
+          "tool": "cancel_order",
+          "error": true
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0003",
+              2
+            ]
+          ],
+          "total": 686,
+          "revision": 1
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0003",
+              2
+            ]
+          ],
+          "total": 686,
+          "revision": 1
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0003",
+              2
+            ]
+          ],
+          "total": 686,
+          "revision": 1
+        },
+        {
+          "tool": "preview_order",
+          "error": false,
+          "items": [
+            [
+              "D0003",
+              2
+            ]
+          ],
+          "total": 686,
+          "revision": 1
+        },
+        {
+          "simulated_user_turn": "Yes",
+          "amount": 686,
+          "stage": 1
+        },
+        {
+          "tool": "place_order",
+          "error": false
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [],
+          "total": 0,
+          "revision": 2
+        },
+        {
+          "tool": "add_to_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 3
+        },
+        {
+          "tool": "view_cart",
+          "error": false,
+          "items": [
+            [
+              "D0001",
+              1
+            ]
+          ],
+          "total": 343,
+          "revision": 3
+        }
+      ],
+      "result": "success"
+    }
+  ]
+}

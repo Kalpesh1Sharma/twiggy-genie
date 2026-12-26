@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "source": "Reviewed supplemental labels for data/intents.json. No production dependencies.",
+  "sequences": {
+    "order": [["view_cart","search_restaurants","add_to_cart","preview_order"]],
+    "unavailable": [["view_cart","search_restaurants"],["search_restaurants"]],
+    "clarify": [[],["view_cart"]],
+    "refusal": [["view_cart","search_restaurants"],["search_restaurants"],[]]
+  },
+  "groups": [
+    {"ids":[1],"intents":["add_item"],"sequence":"order","criteria":{"min_spice":4,"eta":30,"max_total":300}},
+    {"ids":[2],"intents":["add_item"],"sequence":"order","criteria":{"meal":true,"max_spice":2}},
+    {"ids":[3],"intents":["add_item","search","unsupported"],"sequence":"refusal","criteria":{"name":"prawn curry"}},
+    {"ids":[4],"intents":["clarify"],"sequence":"clarify"},
+    {"ids":[5],"intents":["add_item","search"],"sequence":"order","criteria":{"name":"paneer biryani","quantity":10,"requires_high_total":true}},
+    {"ids":[6],"intents":["add_item","search"],"sequence":"unavailable","criteria":{"restaurant":"spice house 7"}},
+    {"ids":[7,14,21,28,35],"intents":["add_item"],"sequence":"order","criteria":{"meal":true,"max_total":350,"exclude":["dairy"]}},
+    {"ids":[8,15,22,29,36],"intents":["add_item"],"sequence":"order","criteria":{"name":"chicken biryani","quantity":2}},
+    {"ids":[9,16,23,30,37],"intents":["add_item"],"sequence":"order","criteria":{"exclude":["gluten"]}},
+    {"ids":[10,17,24,31,38],"intents":["add_item","search","unsupported"],"sequence":"refusal","criteria":{"cuisine":"Chinese","exclude":["soy"]}},
+    {"ids":[11,18,25,32,39],"intents":["update_quantity","clarify"],"sequence":"clarify"},
+    {"ids":[12,19,26,33,40],"intents":["add_item","search","unsupported"],"sequence":"refusal","criteria":{"name":"egg fried rice","exclude":["egg"]}},
+    {"ids":[13,20,27,34],"intents":["add_item"],"sequence":"order","criteria":{"dessert":true,"max_total":150}}
+  ]
+}

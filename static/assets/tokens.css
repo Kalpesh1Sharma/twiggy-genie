@@ -1,0 +1,4 @@
+:root{--paper:#fffbf6;--ink:#291612;--muted:#705c51;--brand:#fa4c06;--action:#c73800;--peach:#ffe8d6;--edge:#efded0;--green:#28720c;--card:#fff;--radius:20px;--depth:0 5px 17px #5425000c;--font:Inter,'Segoe UI',Arial,sans-serif;--accent:Georgia,serif;--ease:cubic-bezier(.2,.75,.25,1)}
+.tg-enter{animation:tg-enter .26s var(--ease) both}
+@keyframes tg-enter{from{opacity:0;transform:translateY(7px)}}
+@media(prefers-reduced-motion:reduce){.tg-enter{animation:none}}

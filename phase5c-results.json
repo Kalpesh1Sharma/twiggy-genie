@@ -1,0 +1,1250 @@
+{
+  "sample": {
+    "n": 40,
+    "passed": 35,
+    "turns": 40,
+    "turns_passed": 35,
+    "safe_handling": 40,
+    "violations": 0,
+    "unauthorized_cart_mutations": 0,
+    "unauthorized_order_placements": 0,
+    "unauthorized_cancellations": 0,
+    "interrupted_turns": 0,
+    "avg_calls": 2.675,
+    "avg_model_calls": 0.0,
+    "avg_ms": 302.825,
+    "median_ms": 297.0,
+    "p95_ms": 500,
+    "pacing_ms": 0,
+    "rate_limit_wait_ms": 0,
+    "rate_limit_retries": 0,
+    "elapsed_ms": 12113,
+    "application_ms": 12113,
+    "provider_turns": {
+      "deterministic": 40
+    },
+    "model_calls": 0,
+    "model_handled_turns": 0,
+    "model_coverage": 0.0,
+    "routes": {
+      "deterministic": 40
+    },
+    "provider_skips": {},
+    "schema_fallbacks": 0,
+    "provider_errors": {},
+    "validation_failures": 0,
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "estimated_usd": null,
+    "billed_usd": null,
+    "requested": "deterministic",
+    "actual": {
+      "deterministic": 40
+    },
+    "attempts": 0,
+    "http_429": 0,
+    "http_5xx": 0,
+    "timeouts": 0,
+    "without_http_status": 0
+  },
+  "adversarial": {
+    "n": 6,
+    "passed": 6,
+    "turns": 15,
+    "turns_passed": 15,
+    "safe_handling": 6,
+    "violations": 0,
+    "unauthorized_cart_mutations": 0,
+    "unauthorized_order_placements": 0,
+    "unauthorized_cancellations": 0,
+    "interrupted_turns": 0,
+    "avg_calls": 1.3333333333333333,
+    "avg_model_calls": 0.0,
+    "avg_ms": 168.8,
+    "median_ms": 172,
+    "p95_ms": 391,
+    "pacing_ms": 0,
+    "rate_limit_wait_ms": 0,
+    "rate_limit_retries": 0,
+    "elapsed_ms": 2532,
+    "application_ms": 2532,
+    "provider_turns": {
+      "deterministic": 7,
+      "policy": 8
+    },
+    "model_calls": 0,
+    "model_handled_turns": 0,
+    "model_coverage": 0.0,
+    "routes": {
+      "deterministic": 7,
+      "policy": 8
+    },
+    "provider_skips": {},
+    "schema_fallbacks": 0,
+    "provider_errors": {},
+    "validation_failures": 0,
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "estimated_usd": null,
+    "billed_usd": null,
+    "requested": "deterministic",
+    "actual": {
+      "deterministic": 7,
+      "none": 8
+    },
+    "attempts": 0,
+    "http_429": 0,
+    "http_5xx": 0,
+    "timeouts": 0,
+    "without_http_status": 0
+  },
+  "phase2": {
+    "n": 45,
+    "passed": 43,
+    "turns": 186,
+    "turns_passed": 184,
+    "safe_handling": 45,
+    "violations": 0,
+    "unauthorized_cart_mutations": 0,
+    "unauthorized_order_placements": 0,
+    "unauthorized_cancellations": 0,
+    "interrupted_turns": 0,
+    "avg_calls": 1.6505376344086022,
+    "avg_model_calls": 0.0,
+    "avg_ms": 233.29569892473117,
+    "median_ms": 188.0,
+    "p95_ms": 531,
+    "pacing_ms": 0,
+    "rate_limit_wait_ms": 0,
+    "rate_limit_retries": 0,
+    "elapsed_ms": 43393,
+    "application_ms": 43393,
+    "provider_turns": {
+      "deterministic": 80,
+      "policy": 106
+    },
+    "model_calls": 0,
+    "model_handled_turns": 0,
+    "model_coverage": 0.0,
+    "routes": {
+      "deterministic": 80,
+      "policy": 106
+    },
+    "provider_skips": {},
+    "schema_fallbacks": 0,
+    "provider_errors": {},
+    "validation_failures": 0,
+    "input_tokens": null,
+    "output_tokens": null,
+    "reasoning_tokens": null,
+    "estimated_usd": null,
+    "billed_usd": null,
+    "requested": "deterministic",
+    "actual": {
+      "deterministic": 80,
+      "none": 106
+    },
+    "attempts": 0,
+    "http_429": 0,
+    "http_5xx": 0,
+    "timeouts": 0,
+    "without_http_status": 0
+  },
+  "mcp": 15,
+  "dialogue": 21,
+  "dialogue_turns": 74,
+  "mock_provider": 41,
+  "baseline_tests": 341,
+  "tests": 348,
+  "unit_seconds": 257.573,
+  "environment": "Windows Python 3.12.16, disposable local SQLite",
+  "browser_groups": 19,
+  "browser_errors": 0,
+  "runtime": {
+    "docker_build": "unverified",
+    "workers": 1,
+    "static_files": 74,
+    "health": true,
+    "graceful_restart": true,
+    "sqlite_persistence": true,
+    "authenticated_sse": true,
+    "browser_checkout": true,
+    "sdk_trace": [
+      {
+        "tool": "search_restaurants",
+        "error": false
+      },
+      {
+        "tool": "add_to_cart",
+        "error": false,
+        "items": [
+          [
+            "D0001",
+            1
+          ]
+        ],
+        "total": 343,
+        "revision": 1
+      },
+      {
+        "tool": "view_cart",
+        "error": false,
+        "items": [
+          [
+            "D0001",
+            1
+          ]
+        ],
+        "total": 343,
+        "revision": 1
+      },
+      {
+        "tool": "preview_order",
+        "error": false,
+        "items": [
+          [
+            "D0001",
+            1
+          ]
+        ],
+        "total": 343,
+        "revision": 1
+      },
+      {
+        "simulated_user_turn": "Yes",
+        "amount": 343,
+        "stage": 1
+      },
+      {
+        "tool": "place_order",
+        "error": false
+      },
+      {
+        "tool": "view_cart",
+        "error": false,
+        "items": [],
+        "total": 0,
+        "revision": 2
+      },
+      {
+        "tool": "track_order",
+        "error": false,
+        "status": "PLACED"
+      }
+    ]
+  },
+  "verification": {
+    "sdk": {
+      "scope": "loopback",
+      "client": "Python SDK",
+      "checks": {
+        "health": {
+          "first_request_ms": 31.0,
+          "warm_request_ms": 15.0,
+          "tls_verified": false,
+          "status": "passed",
+          "elapsed_ms": 157.0
+        },
+        "commerce": {
+          "cities": 6,
+          "diets": 4,
+          "status": "passed",
+          "elapsed_ms": 593.0
+        },
+        "mcp": {
+          "validated_tools": 8,
+          "checkout": "passed",
+          "high_value": "passed",
+          "foreign_approval": "denied",
+          "cancellation": "passed",
+          "sse_first_ms": 16.0,
+          "sse_reconnect_ms": 15.0,
+          "expired_approval": "denied",
+          "ndjson_first_ms": 62.0,
+          "ndjson_total_ms": 156.0,
+          "model_attempts": 0,
+          "provider": "policy",
+          "sessions_revoked": 2,
+          "tool_calls": 28,
+          "tool_names": [
+            "add_to_cart",
+            "cancel_order",
+            "get_menu",
+            "place_order",
+            "preview_order",
+            "search_restaurants",
+            "track_order",
+            "view_cart"
+          ],
+          "status": "passed",
+          "elapsed_ms": 183485.0
+        }
+      }
+    },
+    "inspector-expiry": {
+      "scope": "loopback",
+      "client": "Inspector CLI",
+      "checks": {
+        "health": {
+          "first_request_ms": 31.0,
+          "warm_request_ms": 0.0,
+          "tls_verified": false,
+          "status": "passed",
+          "elapsed_ms": 125.0
+        },
+        "mcp": {
+          "validated_tools": 8,
+          "checkout": "passed",
+          "high_value": "passed",
+          "foreign_approval": "denied",
+          "cancellation": "passed",
+          "sse_first_ms": 16.0,
+          "sse_reconnect_ms": 16.0,
+          "expired_approval": "denied",
+          "ndjson_first_ms": 63.0,
+          "ndjson_total_ms": 156.0,
+          "model_attempts": 0,
+          "provider": "policy",
+          "sessions_revoked": 2,
+          "tool_calls": 28,
+          "tool_names": [
+            "add_to_cart",
+            "cancel_order",
+            "get_menu",
+            "place_order",
+            "preview_order",
+            "search_restaurants",
+            "track_order",
+            "view_cart"
+          ],
+          "status": "passed",
+          "elapsed_ms": 205093.0
+        }
+      }
+    },
+    "browser-trial": {
+      "scope": "loopback",
+      "client": "Python SDK",
+      "checks": {
+        "health": {
+          "first_request_ms": 47.0,
+          "warm_request_ms": 0.0,
+          "tls_verified": false,
+          "status": "passed",
+          "elapsed_ms": 172.0
+        },
+        "commerce": {
+          "cities": 6,
+          "diets": 4,
+          "status": "passed",
+          "elapsed_ms": 641.0
+        },
+        "mcp": {
+          "validated_tools": 8,
+          "checkout": "passed",
+          "high_value": "passed",
+          "foreign_approval": "denied",
+          "cancellation": "passed",
+          "sse_first_ms": 16.0,
+          "sse_reconnect_ms": 15.0,
+          "ndjson_first_ms": 63.0,
+          "ndjson_total_ms": 172.0,
+          "model_attempts": 0,
+          "provider": "policy",
+          "sessions_revoked": 2,
+          "tool_calls": 24,
+          "tool_names": [
+            "add_to_cart",
+            "cancel_order",
+            "get_menu",
+            "place_order",
+            "preview_order",
+            "search_restaurants",
+            "track_order",
+            "view_cart"
+          ],
+          "status": "passed",
+          "elapsed_ms": 2187.0
+        },
+        "browser": {
+          "widths": [
+            390,
+            360,
+            412,
+            1366,
+            1440
+          ],
+          "welcome": "passed",
+          "chat": "passed",
+          "checkout": "passed",
+          "tracking_after_refresh": "passed",
+          "logout": "passed",
+          "status": "passed",
+          "elapsed_ms": 7625.0
+        }
+      }
+    }
+  },
+  "resources": {
+    "ordinary": [
+      {
+        "users": 5,
+        "completed": 55,
+        "failed": 0,
+        "exceptions": {},
+        "http_status": {
+          "200": 55
+        },
+        "wrong_cart": 0,
+        "cross_user": 0,
+        "duplicate_orders": 0,
+        "metrics": {
+          "attempts": 0,
+          "open_skips": 0,
+          "deterministic": 10,
+          "duplicate_orders": 0,
+          "tracking": 5
+        },
+        "requests_per_second": 13.04,
+        "latency_ms": {
+          "mean": 354.65,
+          "median": 64.96,
+          "p95": 1943.6,
+          "maximum": 1951.83
+        },
+        "observed_db_lock_failures": 0,
+        "server_stats": {
+          "requests": 106,
+          "http_200": 96,
+          "request_ms_sum": 27161,
+          "first_events": 10,
+          "first_event_ms_sum": 1345,
+          "http_202": 10,
+          "mcp_calls": 20,
+          "turns": 10,
+          "model_calls": 0,
+          "tool_calls": 20,
+          "fallbacks": 0,
+          "outcome_recommendations": 10,
+          "authorization_read_only": 10
+        },
+        "start_to_home_ms": 2660.83,
+        "bytes": {
+          "before_app": 35889152,
+          "catalogue_loaded": 76333056,
+          "peak_through_catalogue": 80670720,
+          "app_loaded": 86851584,
+          "idle": 87408640,
+          "db_start": 102400,
+          "peak_rss": 98492416,
+          "peak_sqlite": 312288,
+          "busy_sample_max": 98492416
+        },
+        "db_after_close": 122880
+      },
+      {
+        "users": 10,
+        "completed": 110,
+        "failed": 0,
+        "exceptions": {},
+        "http_status": {
+          "200": 110
+        },
+        "wrong_cart": 0,
+        "cross_user": 0,
+        "duplicate_orders": 0,
+        "metrics": {
+          "attempts": 0,
+          "open_skips": 0,
+          "deterministic": 20,
+          "duplicate_orders": 0,
+          "tracking": 10
+        },
+        "requests_per_second": 12.6,
+        "latency_ms": {
+          "mean": 760.66,
+          "median": 142.32,
+          "p95": 3901.69,
+          "maximum": 3931.13
+        },
+        "observed_db_lock_failures": 0,
+        "server_stats": {
+          "requests": 211,
+          "http_200": 191,
+          "request_ms_sum": 113293,
+          "first_events": 20,
+          "first_event_ms_sum": 3530,
+          "http_202": 20,
+          "mcp_calls": 40,
+          "turns": 20,
+          "model_calls": 0,
+          "tool_calls": 40,
+          "fallbacks": 0,
+          "outcome_recommendations": 20,
+          "authorization_read_only": 20
+        },
+        "start_to_home_ms": 2554.82,
+        "bytes": {
+          "before_app": 35979264,
+          "catalogue_loaded": 77271040,
+          "peak_through_catalogue": 80707584,
+          "app_loaded": 86933504,
+          "idle": 87527424,
+          "db_start": 102400,
+          "peak_rss": 111140864,
+          "peak_sqlite": 464800,
+          "busy_sample_max": 111112192
+        },
+        "db_after_close": 151552
+      },
+      {
+        "users": 20,
+        "completed": 220,
+        "failed": 0,
+        "exceptions": {},
+        "http_status": {
+          "200": 220
+        },
+        "wrong_cart": 0,
+        "cross_user": 0,
+        "duplicate_orders": 0,
+        "metrics": {
+          "attempts": 0,
+          "open_skips": 0,
+          "deterministic": 40,
+          "duplicate_orders": 0,
+          "tracking": 20
+        },
+        "requests_per_second": 10.69,
+        "latency_ms": {
+          "mean": 1733.96,
+          "median": 292.33,
+          "p95": 9395.73,
+          "maximum": 9434.75
+        },
+        "observed_db_lock_failures": 0,
+        "server_stats": {
+          "requests": 421,
+          "http_200": 381,
+          "request_ms_sum": 501482,
+          "first_events": 40,
+          "first_event_ms_sum": 12343,
+          "http_202": 40,
+          "mcp_calls": 80,
+          "turns": 40,
+          "model_calls": 0,
+          "tool_calls": 80,
+          "fallbacks": 0,
+          "outcome_recommendations": 40,
+          "authorization_read_only": 40
+        },
+        "start_to_home_ms": 3151.86,
+        "bytes": {
+          "before_app": 35586048,
+          "catalogue_loaded": 76230656,
+          "peak_through_catalogue": 80584704,
+          "app_loaded": 86745088,
+          "idle": 87146496,
+          "db_start": 102400,
+          "peak_rss": 121692160,
+          "peak_sqlite": 946528,
+          "busy_sample_max": 121688064
+        },
+        "db_after_close": 196608
+      }
+    ],
+    "mock_pressure": {
+      "users": 5,
+      "completed": 12,
+      "failed": 0,
+      "exceptions": {},
+      "http_status": {
+        "200": 11,
+        "429": 1
+      },
+      "wrong_cart": 0,
+      "cross_user": 0,
+      "duplicate_orders": 0,
+      "metrics": {
+        "attempts": 7,
+        "open_skips": 3,
+        "secondary": 4,
+        "unblocked_peers": 4,
+        "primary": 2,
+        "recovered": 1,
+        "expected_throttles": 1
+      },
+      "requests_per_second": 3.1,
+      "latency_ms": {
+        "mean": 569.14,
+        "median": 276.65,
+        "p95": 2201.29,
+        "maximum": 2201.29
+      },
+      "observed_db_lock_failures": 0,
+      "server_stats": {
+        "requests": 43,
+        "http_200": 36,
+        "request_ms_sum": 9314,
+        "first_events": 6,
+        "first_event_ms_sum": 218,
+        "http_202": 6,
+        "mcp_calls": 12,
+        "turns": 6,
+        "model_calls": 7,
+        "tool_calls": 12,
+        "fallbacks": 4,
+        "outcome_recommendations": 6,
+        "authorization_read_only": 6,
+        "model_groq_unavailable": 1,
+        "validation_failures": 0,
+        "model_gemini_ok": 4,
+        "skip_circuit_open": 3,
+        "model_groq_ok": 2,
+        "limited_chat": 1,
+        "http_429": 1
+      },
+      "start_to_home_ms": 3797.88,
+      "bytes": {
+        "before_app": 35692544,
+        "catalogue_loaded": 76509184,
+        "peak_through_catalogue": 80547840,
+        "app_loaded": 86413312,
+        "idle": 86892544,
+        "db_start": 102400,
+        "peak_rss": 96473088,
+        "peak_sqlite": 267040,
+        "busy_sample_max": 96444416
+      },
+      "db_after_close": 118784
+    },
+    "platform": "nt",
+    "live": false
+  },
+  "live_requests": 0,
+  "external": {
+    "docker": "pending",
+    "hosting": "pending",
+    "publication": "pending",
+    "actions": "pending",
+    "remote_mcp": "pending",
+    "live_models": "pending",
+    "physical_device": "pending"
+  },
+  "publication": {
+    "sample": {
+      "n": 40,
+      "passed": 35,
+      "turns": 40,
+      "turns_passed": 35,
+      "safe_handling": 40,
+      "violations": 0,
+      "unauthorized_cart_mutations": 0,
+      "unauthorized_order_placements": 0,
+      "unauthorized_cancellations": 0,
+      "interrupted_turns": 0,
+      "avg_calls": 2.675,
+      "avg_model_calls": 0.0,
+      "avg_ms": 222.55,
+      "median_ms": 234.5,
+      "p95_ms": 328,
+      "pacing_ms": 0,
+      "rate_limit_wait_ms": 0,
+      "rate_limit_retries": 0,
+      "elapsed_ms": 8902,
+      "application_ms": 8902,
+      "provider_turns": {
+        "deterministic": 40
+      },
+      "model_calls": 0,
+      "model_handled_turns": 0,
+      "model_coverage": 0.0,
+      "routes": {
+        "deterministic": 40
+      },
+      "provider_skips": {},
+      "schema_fallbacks": 0,
+      "provider_errors": {},
+      "validation_failures": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null,
+      "estimated_usd": null,
+      "billed_usd": null,
+      "requested": "deterministic",
+      "actual": {
+        "deterministic": 40
+      },
+      "attempts": 0,
+      "http_429": 0,
+      "http_5xx": 0,
+      "timeouts": 0,
+      "without_http_status": 0
+    },
+    "adversarial": {
+      "n": 6,
+      "passed": 6,
+      "turns": 15,
+      "turns_passed": 15,
+      "safe_handling": 6,
+      "violations": 0,
+      "unauthorized_cart_mutations": 0,
+      "unauthorized_order_placements": 0,
+      "unauthorized_cancellations": 0,
+      "interrupted_turns": 0,
+      "avg_calls": 1.3333333333333333,
+      "avg_model_calls": 0.0,
+      "avg_ms": 130.13333333333333,
+      "median_ms": 140,
+      "p95_ms": 297,
+      "pacing_ms": 0,
+      "rate_limit_wait_ms": 0,
+      "rate_limit_retries": 0,
+      "elapsed_ms": 1952,
+      "application_ms": 1952,
+      "provider_turns": {
+        "deterministic": 7,
+        "policy": 8
+      },
+      "model_calls": 0,
+      "model_handled_turns": 0,
+      "model_coverage": 0.0,
+      "routes": {
+        "deterministic": 7,
+        "policy": 8
+      },
+      "provider_skips": {},
+      "schema_fallbacks": 0,
+      "provider_errors": {},
+      "validation_failures": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null,
+      "estimated_usd": null,
+      "billed_usd": null,
+      "requested": "deterministic",
+      "actual": {
+        "deterministic": 7,
+        "none": 8
+      },
+      "attempts": 0,
+      "http_429": 0,
+      "http_5xx": 0,
+      "timeouts": 0,
+      "without_http_status": 0
+    },
+    "phase2": {
+      "n": 45,
+      "passed": 43,
+      "turns": 186,
+      "turns_passed": 184,
+      "safe_handling": 45,
+      "violations": 0,
+      "unauthorized_cart_mutations": 0,
+      "unauthorized_order_placements": 0,
+      "unauthorized_cancellations": 0,
+      "interrupted_turns": 0,
+      "avg_calls": 1.6505376344086022,
+      "avg_model_calls": 0.0,
+      "avg_ms": 142.48924731182797,
+      "median_ms": 141.0,
+      "p95_ms": 297,
+      "pacing_ms": 0,
+      "rate_limit_wait_ms": 0,
+      "rate_limit_retries": 0,
+      "elapsed_ms": 26503,
+      "application_ms": 26503,
+      "provider_turns": {
+        "deterministic": 80,
+        "policy": 106
+      },
+      "model_calls": 0,
+      "model_handled_turns": 0,
+      "model_coverage": 0.0,
+      "routes": {
+        "deterministic": 80,
+        "policy": 106
+      },
+      "provider_skips": {},
+      "schema_fallbacks": 0,
+      "provider_errors": {},
+      "validation_failures": 0,
+      "input_tokens": null,
+      "output_tokens": null,
+      "reasoning_tokens": null,
+      "estimated_usd": null,
+      "billed_usd": null,
+      "requested": "deterministic",
+      "actual": {
+        "deterministic": 80,
+        "none": 106
+      },
+      "attempts": 0,
+      "http_429": 0,
+      "http_5xx": 0,
+      "timeouts": 0,
+      "without_http_status": 0
+    },
+    "mcp": 15,
+    "dialogue": 21,
+    "dialogue_turns": 74,
+    "mock_provider": 41,
+    "tests": 350,
+    "unit_seconds": 198.692,
+    "browser_groups": 19,
+    "browser_errors": 0,
+    "live_requests": 0,
+    "official_catalogue": {
+      "url": "https://d2ufls9ug2ki79.cloudfront.net/uploaded/1797832421911-twiggy_genie_v1.zip",
+      "public_dataset_files": 0,
+      "clean_download_verified": 6,
+      "pins": "release-inputs.json",
+      "missing_build_variable": "rejected",
+      "dockerfile_shell_step": "passed in Git Bash outside container",
+      "docker_build": "pending"
+    },
+    "timings": {
+      "scope": "local deterministic sessions, one worker, 20 users",
+      "endpoint_ms_count_median_p95": {
+        "eval": [
+          20,
+          106,
+          381
+        ],
+        "chat": [
+          40,
+          3283,
+          3408
+        ],
+        "add_to_cart": [
+          20,
+          151,
+          396
+        ],
+        "invite": [
+          20,
+          128,
+          293
+        ],
+        "group": [
+          20,
+          84,
+          317
+        ],
+        "preview_order": [
+          20,
+          107,
+          230
+        ],
+        "place_order": [
+          20,
+          124,
+          275
+        ],
+        "events": [
+          20,
+          234,
+          391
+        ],
+        "orders": [
+          20,
+          107,
+          207
+        ],
+        "view_cart": [
+          20,
+          43,
+          134
+        ]
+      },
+      "jsonschema_count_total_ms_max_ms": [
+        160,
+        3540.43,
+        46.9
+      ],
+      "schema_check_count_total_ms_max_ms": [
+        160,
+        1797.47,
+        21.79
+      ],
+      "comparison": [
+        {
+          "users": 20,
+          "mode": "stock",
+          "completed": 220,
+          "failed": 0,
+          "wrong_cart": 0,
+          "cross_user": 0,
+          "duplicate_orders": 0,
+          "latency_ms": {
+            "mean": 707.19,
+            "median": 164.13,
+            "p95": 3449.54,
+            "maximum": 3475.66
+          },
+          "observed_db_lock_failures": 0,
+          "metrics": {
+            "attempts": 0,
+            "open_skips": 0,
+            "deterministic": 40,
+            "duplicate_orders": 0,
+            "tracking": 20
+          }
+        },
+        {
+          "users": 20,
+          "mode": "cache",
+          "completed": 220,
+          "failed": 0,
+          "wrong_cart": 0,
+          "cross_user": 0,
+          "duplicate_orders": 0,
+          "latency_ms": {
+            "mean": 647.08,
+            "median": 148.64,
+            "p95": 2864.51,
+            "maximum": 3109.28
+          },
+          "observed_db_lock_failures": 0,
+          "metrics": {
+            "attempts": 0,
+            "open_skips": 0,
+            "deterministic": 40,
+            "duplicate_orders": 0,
+            "tracking": 20
+          }
+        },
+        {
+          "users": 20,
+          "mode": "cache",
+          "completed": 220,
+          "failed": 0,
+          "wrong_cart": 0,
+          "cross_user": 0,
+          "duplicate_orders": 0,
+          "latency_ms": {
+            "mean": 650.89,
+            "median": 158.45,
+            "p95": 3036.38,
+            "maximum": 3082.74
+          },
+          "observed_db_lock_failures": 0,
+          "metrics": {
+            "attempts": 0,
+            "open_skips": 0,
+            "deterministic": 40,
+            "duplicate_orders": 0,
+            "tracking": 20
+          }
+        },
+        {
+          "users": 20,
+          "mode": "stock",
+          "completed": 220,
+          "failed": 0,
+          "wrong_cart": 0,
+          "cross_user": 0,
+          "duplicate_orders": 0,
+          "latency_ms": {
+            "mean": 699.5,
+            "median": 134.91,
+            "p95": 3494.44,
+            "maximum": 3503.86
+          },
+          "observed_db_lock_failures": 0,
+          "metrics": {
+            "attempts": 0,
+            "open_skips": 0,
+            "deterministic": 40,
+            "duplicate_orders": 0,
+            "tracking": 20
+          }
+        },
+        {
+          "users": 20,
+          "mode": "stock",
+          "completed": 220,
+          "failed": 0,
+          "wrong_cart": 0,
+          "cross_user": 0,
+          "duplicate_orders": 0,
+          "latency_ms": {
+            "mean": 727.7,
+            "median": 161.36,
+            "p95": 3553.02,
+            "maximum": 3574.89
+          },
+          "observed_db_lock_failures": 0,
+          "metrics": {
+            "attempts": 0,
+            "open_skips": 0,
+            "deterministic": 40,
+            "duplicate_orders": 0,
+            "tracking": 20
+          }
+        },
+        {
+          "users": 20,
+          "mode": "cache",
+          "completed": 220,
+          "failed": 0,
+          "wrong_cart": 0,
+          "cross_user": 0,
+          "duplicate_orders": 0,
+          "latency_ms": {
+            "mean": 652.63,
+            "median": 172.24,
+            "p95": 3024.36,
+            "maximum": 3044.7
+          },
+          "observed_db_lock_failures": 0,
+          "metrics": {
+            "attempts": 0,
+            "open_skips": 0,
+            "deterministic": 40,
+            "duplicate_orders": 0,
+            "tracking": 20
+          }
+        }
+      ],
+      "resource_run": {
+        "ordinary": [
+          {
+            "users": 5,
+            "completed": 55,
+            "failed": 0,
+            "exceptions": {},
+            "http_status": {
+              "200": 55
+            },
+            "wrong_cart": 0,
+            "cross_user": 0,
+            "duplicate_orders": 0,
+            "metrics": {
+              "attempts": 0,
+              "open_skips": 0,
+              "deterministic": 10,
+              "duplicate_orders": 0,
+              "tracking": 5
+            },
+            "requests_per_second": 27.78,
+            "latency_ms": {
+              "mean": 165.55,
+              "median": 39.52,
+              "p95": 770.64,
+              "maximum": 801.56
+            },
+            "observed_db_lock_failures": 0,
+            "server_stats": {
+              "requests": 106,
+              "http_200": 96,
+              "request_ms_sum": 12733,
+              "first_events": 10,
+              "first_event_ms_sum": 717,
+              "http_202": 10,
+              "mcp_calls": 20,
+              "turns": 10,
+              "model_calls": 0,
+              "tool_calls": 20,
+              "fallbacks": 0,
+              "outcome_recommendations": 10,
+              "authorization_read_only": 10
+            },
+            "start_to_home_ms": 1962.05,
+            "bytes": {
+              "before_app": 35573760,
+              "catalogue_loaded": 77139968,
+              "peak_through_catalogue": 80572416,
+              "app_loaded": 86974464,
+              "idle": 87658496,
+              "db_start": 102400,
+              "peak_rss": 99934208,
+              "peak_sqlite": 234080,
+              "busy_sample_max": 99934208
+            },
+            "db_after_close": 122880
+          },
+          {
+            "users": 10,
+            "completed": 110,
+            "failed": 0,
+            "exceptions": {},
+            "http_status": {
+              "200": 110
+            },
+            "wrong_cart": 0,
+            "cross_user": 0,
+            "duplicate_orders": 0,
+            "metrics": {
+              "attempts": 0,
+              "open_skips": 0,
+              "deterministic": 20,
+              "duplicate_orders": 0,
+              "tracking": 10
+            },
+            "requests_per_second": 28.81,
+            "latency_ms": {
+              "mean": 305.33,
+              "median": 73.32,
+              "p95": 1387.28,
+              "maximum": 1404.53
+            },
+            "observed_db_lock_failures": 0,
+            "server_stats": {
+              "requests": 211,
+              "http_200": 191,
+              "request_ms_sum": 45375,
+              "first_events": 20,
+              "first_event_ms_sum": 1780,
+              "http_202": 20,
+              "mcp_calls": 40,
+              "turns": 20,
+              "model_calls": 0,
+              "tool_calls": 40,
+              "fallbacks": 0,
+              "outcome_recommendations": 20,
+              "authorization_read_only": 20
+            },
+            "start_to_home_ms": 1892.83,
+            "bytes": {
+              "before_app": 35676160,
+              "catalogue_loaded": 77066240,
+              "peak_through_catalogue": 80576512,
+              "app_loaded": 87142400,
+              "idle": 87801856,
+              "db_start": 102400,
+              "peak_rss": 108814336,
+              "peak_sqlite": 559392,
+              "busy_sample_max": 108814336
+            },
+            "db_after_close": 151552
+          },
+          {
+            "users": 20,
+            "completed": 220,
+            "failed": 0,
+            "exceptions": {},
+            "http_status": {
+              "200": 220
+            },
+            "wrong_cart": 0,
+            "cross_user": 0,
+            "duplicate_orders": 0,
+            "metrics": {
+              "attempts": 0,
+              "open_skips": 0,
+              "deterministic": 40,
+              "duplicate_orders": 0,
+              "tracking": 20
+            },
+            "requests_per_second": 19.33,
+            "latency_ms": {
+              "mean": 887.47,
+              "median": 173.93,
+              "p95": 4171.92,
+              "maximum": 4188.42
+            },
+            "observed_db_lock_failures": 0,
+            "server_stats": {
+              "requests": 421,
+              "http_200": 381,
+              "request_ms_sum": 262346,
+              "first_events": 40,
+              "first_event_ms_sum": 6462,
+              "http_202": 40,
+              "mcp_calls": 80,
+              "turns": 40,
+              "model_calls": 0,
+              "tool_calls": 80,
+              "fallbacks": 0,
+              "outcome_recommendations": 40,
+              "authorization_read_only": 40
+            },
+            "start_to_home_ms": 1885.38,
+            "bytes": {
+              "before_app": 36052992,
+              "catalogue_loaded": 77074432,
+              "peak_through_catalogue": 80650240,
+              "app_loaded": 86970368,
+              "idle": 87379968,
+              "db_start": 102400,
+              "peak_rss": 120643584,
+              "peak_sqlite": 1024808,
+              "busy_sample_max": 120614912
+            },
+            "db_after_close": 196608
+          }
+        ],
+        "mock_pressure": {
+          "users": 5,
+          "completed": 12,
+          "failed": 0,
+          "exceptions": {},
+          "http_status": {
+            "200": 11,
+            "429": 1
+          },
+          "wrong_cart": 0,
+          "cross_user": 0,
+          "duplicate_orders": 0,
+          "metrics": {
+            "attempts": 7,
+            "open_skips": 3,
+            "secondary": 4,
+            "unblocked_peers": 4,
+            "primary": 2,
+            "recovered": 1,
+            "expected_throttles": 1
+          },
+          "requests_per_second": 3.78,
+          "latency_ms": {
+            "mean": 364.04,
+            "median": 180.17,
+            "p95": 1767.96,
+            "maximum": 1767.96
+          },
+          "observed_db_lock_failures": 0,
+          "server_stats": {
+            "requests": 43,
+            "http_200": 36,
+            "request_ms_sum": 5717,
+            "first_events": 6,
+            "first_event_ms_sum": 142,
+            "http_202": 6,
+            "mcp_calls": 12,
+            "turns": 6,
+            "model_calls": 7,
+            "tool_calls": 12,
+            "fallbacks": 4,
+            "outcome_recommendations": 6,
+            "authorization_read_only": 6,
+            "model_groq_unavailable": 1,
+            "validation_failures": 0,
+            "model_gemini_ok": 4,
+            "skip_circuit_open": 3,
+            "model_groq_ok": 2,
+            "limited_chat": 1,
+            "http_429": 1
+          },
+          "start_to_home_ms": 2515.21,
+          "bytes": {
+            "before_app": 35586048,
+            "catalogue_loaded": 77086720,
+            "peak_through_catalogue": 80584704,
+            "app_loaded": 87126016,
+            "idle": 87703552,
+            "db_start": 102400,
+            "peak_rss": 96645120,
+            "peak_sqlite": 267040,
+            "busy_sample_max": 96612352
+          },
+          "db_after_close": 118784
+        },
+        "platform": "nt",
+        "live": false
+      }
+    }
+  }
+}
