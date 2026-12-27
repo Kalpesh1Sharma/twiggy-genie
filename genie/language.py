@@ -160,7 +160,7 @@ def explicit(t):
         t,
     ):
         each = re.match(
-            r"\s*(each|per (?:dish|item|portion)|apiece)", money_text[m.end() :]
+            r"\s*(?:rupees?\s+|rs\.?\s+)?(each|per (?:dish|item|portion)|apiece)\b", money_text[m.end() :]
         )
         values["maximum_price_per_item" if each else "maximum_total_budget"] = int(
             (m[1] or m[2]).replace(",", "")

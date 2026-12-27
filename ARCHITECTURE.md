@@ -90,6 +90,10 @@ sequenceDiagram
 
 Cart revisions, session expiry after acquiring the write lock, the 180-second expiry, the owner, the snapshot and a fresh computation of restaurant, diet, allergen, spend and time rules all constrain the write. Two competing checkouts can consume the approval once. An invitation contribution changes the revision. Saving a profile clears the bag, invite, approval and conversation records. Conditional language cannot approve. A web preview uses a private process-local nonce plus a browser step. Another turn consumes that opportunity. External assistants must also collect consent. A server cannot observe the human conversation behind an external client.
 
+## Data model
+
+SQLite stores the profile, cart and monotonic cart revision on each user. Sessions link bearer digests to a user and expiry. Approval rows bind the owner, cart revision, snapshot, stage and expiry to a nonce digest. A successful checkout consumes the approval and writes an order snapshot. Order status derives from creation time and cancellation. Invites, conversation state and saved food preferences have separate lifetimes. The read-only restaurant and dish catalogue joins by restaurant ID. Local transactions simplify consent and concurrency but one writable volume limits scale-out.
+
 ## Persistence and interruptions
 
 Temporary conversation state is scoped by user and the digest of token, conversation ID and profile. Six intent tuples are retained, with a 30-minute default lifetime and a 15-minute shortlist cap. Explicit food preferences and history are user-specific. SQLite startup is additive. Indexed sweeps remove expired operational records and eligible inactive guests. Registered profiles and completed orders survive restart.
@@ -113,7 +117,7 @@ flowchart LR
   Service -->|optional planning only| Providers[Groq then Gemini]
 ```
 
-This is the proposed topology. Local verification uses loopback with test host headers. TLS termination, forwarded headers and platform resource limits still need a real deployment. The application computes the Railway browser origin from the configured exact host. The server ignores forwarded identity information. This protects origin and admission decisions at the cost of sometimes sharing an IP bucket behind the edge.
+The Railway deployment serves the UI and authenticated MCP on the same HTTPS origin. Hosted checks verified public TLS and authenticated browser requests. The internal forwarding chain and production resource ceilings were not inspected. The application computes the Railway browser origin from the configured exact host. The server ignores forwarded identity information. This protects origin and admission decisions at the cost of sometimes sharing an IP bucket behind the edge.
 
 A web request streams progress, structured tool events and an authoritative final record. Tracking uses a separate authenticated SSE stream, checks session validity during the simulation and ends on terminal status. Event intervals are short during the active order, so there is no background heartbeat. A disconnect triggers reconciliation on reconnect. No stream retries a committed write. The container validates its state mount before opening SQLite. Only one worker owns in-memory approvals and circuits. See [deployment](RAILWAY.md) for lost-response handling, backup, recovery and scaling constraints.
 

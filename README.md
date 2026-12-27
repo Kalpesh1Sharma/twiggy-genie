@@ -2,7 +2,7 @@
 
 Order from 120 simulated restaurants across six Indian cities. Ask for food in English or Hinglish, compare price and arrival time, edit a shared bag and track the order. The same commerce service works from an external MCP assistant.
 
-**Application and MCP** · Local demo available. Public HTTPS and `/mcp` await deployment and verification. [Integration workflow and results](https://github.com/Kalpesh1Sharma/twiggy-genie/actions/workflows/test.yml).  
+[Open the Railway demo](https://twiggy-genie-production-4a7ff659.up.railway.app) · [Streamable HTTP MCP](https://twiggy-genie-production-4a7ff659.up.railway.app/mcp) · [Readiness](https://twiggy-genie-production-4a7ff659.up.railway.app/health/ready) · [Integration workflow and results](https://github.com/Kalpesh1Sharma/twiggy-genie/actions/workflows/test.yml).  
 [Try the demo](#two-minute-demo) · [Windows setup](#run-on-windows) · [MCP client](MCP-CLIENT.md) · [Submission evidence](SUBMISSION-CHECKLIST.md)
 
 ![Welcome and local recommendations](phase5b-browser-verified/01-welcome-1440.png)
@@ -61,6 +61,8 @@ Requests have a 14-second planning deadline, up to three actual attempts, indepe
 
 ## Bearer token and real MCP client
 
+For the hosted demo open a private browser window. The app creates a guest. To test persistent login, create a disposable account from the account menu, log out and sign back in. There is no shared password. For an independent client set `$base='https://twiggy-genie-production-4a7ff659.up.railway.app'` in the example below and connect to `$base/mcp` with the resulting bearer. The token endpoint is `POST https://twiggy-genie-production-4a7ff659.up.railway.app/api/eval/token`. Keep credentials out of URLs, chat and screenshots.
+
 Registration is optional. Every valid `POST /api/eval/token` returns `{"token":"…"}` for a fresh disposable profile. Supply `Authorization: Bearer <token>` on subsequent requests. Sign-up and login support a persistent account. Tokens expire in 24 hours and logout invalidates the current session.
 
 In a second PowerShell window with the local server running, keep the token in memory.
@@ -70,7 +72,7 @@ $base='http://127.0.0.1:8000'; $token=(Invoke-RestMethod -Method Post -Uri "$bas
 Invoke-RestMethod -Method Post -Uri "$base/api/view_cart" -Headers @{Authorization="Bearer $token"} -ContentType 'application/json' -Body '{}'
 ```
 
-For a verified local SDK exercise run `.\.venv\Scripts\python.exe -B run_challenge.py mcp --output ("sdk-"+[guid]::NewGuid()+".json")`. It starts its own isolated server. For MCP Inspector follow the [manual instructions](DEPLOYMENT.md#inspector). The local Inspector CLI and the SDK both passed. Hosted tests are pending. Revoke the example session with `Invoke-RestMethod -Method Post -Uri "$base/api/logout" -Headers @{Authorization="Bearer $token"} | Out-Null` and close the shell.
+For a verified local SDK exercise run `.\.venv\Scripts\python.exe -B run_challenge.py mcp --output ("sdk-"+[guid]::NewGuid()+".json")`. It starts its own isolated server. For MCP Inspector follow the [manual instructions](DEPLOYMENT.md#inspector). The local Inspector CLI and the SDK both passed. The Python SDK also exercised all eight tools on Railway. Revoke the example session with `Invoke-RestMethod -Method Post -Uri "$base/api/logout" -Headers @{Authorization="Bearer $token"} | Out-Null` and close the shell.
 
 | MCP tool | Example arguments | Meaning |
 |---|---|---|
@@ -106,6 +108,10 @@ The local suite covers 348 independently reviewed tests plus 2 publication check
 
 Run `python -B -m unittest -q` with the locked environment and `GENIE_PROVIDER=deterministic`. For installation of the optional browser dependencies and exact evaluation commands see [testing](EVALUATION.md). The [checklist](SUBMISSION-CHECKLIST.md) maps the implementation to the scoring categories.
 
+## AI usage
+
+ChatGPT generated project artwork. Codex assisted with implementation, testing, documentation and audit. At runtime Groq and Gemini can propose structured plans. Python validates them and executes commerce calls. Explicit approval stays in backend code. Use synthetic inputs because planning may send conversational text to a configured provider.
+
 ## Deployment and limitations
 
-Run one worker behind HTTPS with a persistent local volume. Check the Integration workflow for Docker results. Public HTTPS and live provider failover still require separate verification. Delivery is simulated. Menu tags cannot verify cross-contact. The original data comes from India AI Open Round 2. The owner generated the illustrations and branding with ChatGPT during development and approved their inclusion in this repository. No additional rights are granted here.
+Run one worker behind HTTPS with a persistent local volume. Check the Integration workflow for Docker results. Railway HTTPS and Groq planning were observed. Hosted Gemini failover remains unverified. Delivery is simulated. Menu tags cannot verify cross-contact. The original data comes from India AI Open Round 2. The owner generated the illustrations and branding with ChatGPT during development and approved their inclusion in this repository. No additional rights are granted here.

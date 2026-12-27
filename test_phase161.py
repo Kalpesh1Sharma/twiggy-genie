@@ -42,6 +42,19 @@ def isolated(replies, retries=1, max_wait=30):
     ), hosts
 
 
+class CurrencyLimits(unittest.TestCase):
+    def test_units_before_per_item_qualifier(self):
+        from genie.language import explicit
+
+        for suffix in ("rupees each", "rs per dish", "each"):
+            limits = explicit("under 230 " + suffix)
+            self.assertEqual(limits["maximum_price_per_item"], 230)
+            self.assertNotIn("maximum_total_budget", limits)
+        total = explicit("under 230 rupees")
+        self.assertEqual(total["maximum_total_budget"], 230)
+        self.assertNotIn("maximum_price_per_item", total)
+
+
 class QuantityReferences(unittest.TestCase):
     client = support.base.Chat.client
     chat = support.base.Chat.chat
